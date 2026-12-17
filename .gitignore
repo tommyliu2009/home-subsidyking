@@ -1,0 +1,7 @@
+pages/
+*.png
+__pycache__/
+meta.py
+dates.py
+uitest.py
+home_run.log

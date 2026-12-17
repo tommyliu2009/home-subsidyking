@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 01:12",
+ "generated": "2026-12-18 01:24",
  "counts": {
   "green": 36,
   "yellow": 4,
@@ -280,7 +280,7 @@
   {
    "name": "聯智有限公司",
    "url": "https://web.2ndbrain.tw/",
-   "section": "grok",
+   "section": "lianzhi",
    "http": 200,
    "cert_expires": "2027-03-06",
    "https_ok": true,
@@ -292,7 +292,7 @@
   {
    "name": "第二大腦學院",
    "url": "https://www.2ndbrain.tw/",
-   "section": "grok",
+   "section": "lianzhi",
    "http": 200,
    "cert_expires": "2027-01-24",
    "https_ok": true,
@@ -404,7 +404,7 @@
   {
    "name": "第二大腦｜2027 課程總表",
    "url": "https://sites.google.com/view/2ndbrain-2027",
-   "section": "muse",
+   "section": "lianzhi",
    "http": 200,
    "cert_expires": "2027-02-22",
    "https_ok": true,

@@ -18,7 +18,9 @@ UA = 'Mozilla/5.0 (compatible; RenheHomePortal/1.0; +https://home.subsidyking.tw
 HOST = 'home.subsidyking.tw'
 BASE = 'https://' + HOST + '/'
 CATS = ['補助', '標案', '新聞', '金流/股票', '教育/場地', '仁禾', '其他']
-SEC_LABEL = {'grok': 'Grok Bot 維護', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
+SEC_LABEL = {'grok': 'Grok Bot 維護', 'lianzhi': '聯智網站', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
+WHO_LABEL = {'grok': 'Grok Bot 維護', 'muse': 'Muse 維護', 'monitor': '只監看'}
+SECTIONS = ['grok', 'lianzhi', 'muse', 'monitor', 'other']
 
 cfg = json.load(open(os.path.join(HERE, 'sites.json'), encoding='utf8'))
 sites = cfg['sites']
@@ -218,12 +220,12 @@ def card(s):
     notes = ''
     if L != 'green' and r['notes']:
         notes = f'<p class="note n-{L}">⚠ ' + esc('；'.join(r['notes'])) + '</p>'
-    search = ' '.join([s['name'], s['intro'], s['category'], SEC_LABEL[s['section']], show_host]).lower()
-    return f'''<article class="card l-{L}" data-s="{esc(search)}" data-light="{L}">
+    search = ' '.join([s['name'], s['intro'], s['category'], WHO_LABEL.get(s.get('maintainer', s['section']), ''), show_host]).lower()
+    return f'''<article class="card l-{L}" data-s="{esc(search)}" data-light="{L}" data-href="{esc(s['url'])}">
 <div class="ch"><span class="dot" title="{LIGHT_TXT[L]}" aria-label="狀態：{LIGHT_TXT[L]}"></span><h3><a href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(s['name'])}</a></h3><span class="badge b-{L}">{LIGHT_TXT[L]}</span></div>
 <p class="intro">{esc(s['intro'])}</p>
-<p class="meta"><span>{esc(show_host)}</span><span>HTTP {esc(r.get('http') or '—')}</span><span>{esc(https)}</span></p>
-<p class="meta"><span>資料更新：{esc(upd)}</span><span class="who">{esc(SEC_LABEL[s['section']])}</span></p>
+<p class="meta"><span><a class="dom" href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(show_host)}</a></span><span>HTTP {esc(r.get('http') or '—')}</span><span>{esc(https)}</span></p>
+<p class="meta"><span>資料更新：{esc(upd)}</span><span class="who">{esc(WHO_LABEL.get(s.get('maintainer', s['section']), ''))}</span></p>
 {notes}
 </article>'''
 
@@ -268,9 +270,9 @@ nav.jump{margin:8px auto 0;display:flex;flex-wrap:wrap;gap:8px}nav.jump a{backgr
 .sd{margin:0 0 10px;color:var(--muted);font-size:.95rem}
 .cat{margin:16px 0 8px;color:var(--terra);font-size:1.1rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--amber);border-radius:12px;padding:14px;box-shadow:0 1px 3px rgba(90,50,20,.06)}
+.card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--amber);border-radius:12px;padding:14px;box-shadow:0 1px 3px rgba(90,50,20,.06)}
 .card.l-red{border-top-color:var(--red)}.card.l-yellow{border-top-color:var(--yellow)}
-.ch{display:flex;align-items:center;gap:8px}.ch h3{margin:0;font-size:1.08rem;flex:1}.ch h3 a{text-decoration:none}
+.ch{display:flex;align-items:center;gap:8px}.ch h3{margin:0;font-size:1.08rem;flex:1}.ch h3 a{text-decoration:none}.ch h3 a::after{content:'';position:absolute;inset:0;border-radius:12px}.card:hover{box-shadow:0 3px 10px rgba(90,50,20,.16)}.dom{position:relative;z-index:1}.card a:focus-visible{outline:2px solid var(--terra)}
 .badge{font-size:.78rem;border-radius:999px;padding:1px 9px;color:#fff}.b-green{background:var(--green)}.b-yellow{background:#b88200}.b-red{background:var(--red)}
 .intro{margin:8px 0;font-size:.95rem}
 .meta{margin:2px 0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.82rem;color:var(--muted)}
@@ -294,6 +296,7 @@ q.addEventListener('input',run);bs.forEach(function(b){b.addEventListener('click
 
 body = '\n'.join([
     section_html('grok', 'Grok Bot 維護的網站', '每天自動更新與檢查的網站，依類別排列。'),
+    section_html('lianzhi', '聯智網站', '聯智有限公司與第二大腦學院相關網站。'),
     section_html('muse', 'Muse 維護的網站', '由 Muse 維護，這裡只列連結與狀態。'),
     section_html('monitor', '只監看的網站', '只做狀態監看，不修改內容。'),
     section_html('other', '其他已建網站', ''),
@@ -307,25 +310,25 @@ page = f'''<!doctype html>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-7374EDFKBH"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('js',new Date());gtag('config','G-7374EDFKBH');</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>仁禾網站總覽｜補助、標案、新聞與合作網站一站導覽</title>
-<meta name="description" content="仁禾管理顧問建立與維護的網站總覽：補助、標案、新聞、政府金流、課程與場地等網站，附各站簡介與每日狀態燈號。">
+<title>網站總覽｜補助、標案、新聞與合作網站一站導覽</title>
+<meta name="description" content="建立與維護的網站總覽：補助、標案、新聞、政府金流、課程與場地等網站，附各站簡介與每日狀態燈號。">
 <link rel="canonical" href="{BASE}">
-<meta property="og:title" content="仁禾網站總覽">
-<meta property="og:description" content="仁禾管理顧問建立與維護的網站總覽，附各站簡介與每日狀態燈號。">
+<meta property="og:title" content="網站總覽">
+<meta property="og:description" content="建立與維護的網站總覽，附各站簡介與每日狀態燈號。">
 <meta property="og:url" content="{BASE}">
 <meta property="og:type" content="website">
 <style>{CSS}</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
-<h1>仁禾網站總覽</h1>
-<p>仁禾管理顧問建立與維護的網站，以及合作夥伴維護、巡查中的網站，共 {len(sites)} 站。</p>
+<h1>網站總覽</h1>
+<p>建立與維護的網站，以及合作夥伴維護、巡查中的網站，共 {len(sites)} 站。點任一張卡片即可在新分頁開啟該網站。</p>
 <div class="stats"><span class="stat">更新時間：{stamp}（台北時間）</span><span class="stat"><span class="dot green"></span>正常 {counts['green']}</span><span class="stat"><span class="dot yellow"></span>注意 {counts['yellow']}</span><span class="stat"><span class="dot red"></span>異常 {counts['red']}</span></div>
 </div></header>
 <main class="wrap">
 <div class="tools"><input id="q" type="search" placeholder="搜尋網站名稱、簡介或類別" aria-label="搜尋網站">
 <button data-f="all" class="on">全部</button><button data-f="green">正常</button><button data-f="yellow">注意</button><button data-f="red">異常</button></div>
-<nav class="jump"><a href="#grok">Grok Bot 維護</a><a href="#muse">Muse 維護</a><a href="#monitor">只監看</a></nav>
+<nav class="jump"><a href="#grok">Grok Bot 維護</a><a href="#lianzhi">聯智網站</a><a href="#muse">Muse 維護</a><a href="#monitor">只監看</a></nav>
 <p class="legend">燈號說明：綠燈＝正常；黃燈＝小問題（資料較久未更新、憑證提醒、缺少 GA 或廣告、回應慢、保留中）；紅燈＝打不開或重大錯誤（含 HTTPS 憑證失效）。狀態每天自動檢查更新。</p>
 {body}
 </main>
@@ -350,8 +353,8 @@ open(idx, 'w', encoding='utf8').write(page)
 open(os.path.join(SITE, 'CNAME'), 'w').write(HOST + '\n')
 open(os.path.join(SITE, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {BASE}sitemap.xml\n')
 open(os.path.join(SITE, 'sitemap.xml'), 'w').write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>{BASE}</loc><lastmod>{TODAY.isoformat()}</lastmod></url>\n</urlset>\n')
-llms = ['# 仁禾網站總覽', '', '> 仁禾管理顧問建立與維護的網站總覽，附各站簡介。', '']
-for sec in ('grok', 'muse', 'monitor', 'other'):
+llms = ['# 網站總覽', '', '> 建立與維護的網站總覽，附各站簡介。', '']
+for sec in SECTIONS:
     ss = [s for s in sites if s['section'] == sec]
     if not ss: continue
     llms += [f'## {SEC_LABEL[sec]}', ''] + [f'- [{s["name"]}]({s["url"]})：{s["intro"]}' for s in ss] + ['']

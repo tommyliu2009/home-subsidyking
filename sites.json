@@ -1,5 +1,5 @@
 {
-  "_comment": "home.subsidyking.tw 總首頁的網站清單（人工維護）。section: grok=Grok Bot 維護, muse=Muse 維護（只列連結）, monitor=只監看, other=其他已建網站。daily=true 表示每天應更新，超過 stale_days 天未更新亮黃燈。expect_ga 為應有的 GA ID；check_ad=true 檢查仁禾三行廣告。",
+  "_comment": "home.subsidyking.tw 總首頁的網站清單（人工維護）。section: grok=Grok Bot 維護, lianzhi=聯智網站, muse=Muse 維護（只列連結）, monitor=只監看, other=其他已建網站。maintainer: 卡片上顯示的維護者（grok/muse/monitor）。daily=true 表示每天應更新，超過 stale_days 天未更新亮黃燈。expect_ga 為應有的 GA ID；check_ad=true 檢查仁禾三行廣告。",
   "stale_days": 2,
   "exclude_hosts": [
     "home.subsidyking.tw",
@@ -42,7 +42,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "獎補助資訊網",
@@ -53,7 +54,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "研發補助王",
@@ -64,7 +66,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "節能補助王",
@@ -75,7 +78,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "減碳補助王",
@@ -86,7 +90,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "長照補助網",
@@ -97,7 +102,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "單店補助10萬",
@@ -108,7 +114,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "就業安定基金分析網",
@@ -119,7 +126,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "標案王",
@@ -130,7 +138,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "台灣政府補助新聞網",
@@ -141,7 +150,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "新住民&新移民全球新聞網",
@@ -152,7 +162,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "客家全球新聞網",
@@ -163,7 +174,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "原住民全球新聞網",
@@ -174,7 +186,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "政府金流網",
@@ -185,7 +198,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "台股資金脈動",
@@ -196,7 +210,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": false
+      "check_ad": false,
+      "maintainer": "grok"
     },
     {
       "name": "全球資產觀察",
@@ -207,7 +222,8 @@
       "section": "grok",
       "daily": false,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": false
+      "check_ad": false,
+      "maintainer": "grok"
     },
     {
       "name": "台灣不動產市場觀察",
@@ -218,7 +234,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": false
+      "check_ad": false,
+      "maintainer": "grok"
     },
     {
       "name": "課程王",
@@ -232,7 +249,8 @@
       "check_ad": true,
       "assets": [
         "/data/courses.json"
-      ]
+      ],
+      "maintainer": "grok"
     },
     {
       "name": "台灣教室網",
@@ -243,7 +261,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "仁禾管理顧問",
@@ -254,7 +273,8 @@
       "section": "grok",
       "daily": false,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "仁瀚未來",
@@ -265,7 +285,8 @@
       "section": "grok",
       "daily": false,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "勞動法規網",
@@ -276,7 +297,8 @@
       "section": "grok",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
-      "check_ad": true
+      "check_ad": true,
+      "maintainer": "grok"
     },
     {
       "name": "聯智有限公司",
@@ -284,10 +306,11 @@
       "repo": "lianzhi",
       "intro": "聯智有限公司官網，介紹臺中勞務標案整合承攬、研究規劃顧問與培訓課程等服務。",
       "category": "其他",
-      "section": "grok",
+      "section": "lianzhi",
       "daily": false,
       "expect_ga": "G-LM1ERB6KV3",
-      "check_ad": false
+      "check_ad": false,
+      "maintainer": "grok"
     },
     {
       "name": "第二大腦學院",
@@ -295,10 +318,11 @@
       "repo": "second-brain-academy",
       "intro": "協助企業主、企業二代與高階主管建立 AI 第二大腦，提供實作課程與一對一輔導。",
       "category": "其他",
-      "section": "grok",
+      "section": "lianzhi",
       "daily": false,
       "expect_ga": "G-LM1ERB6KV3",
-      "check_ad": false
+      "check_ad": false,
+      "maintainer": "grok"
     },
     {
       "name": "web22 保留中",
@@ -310,7 +334,8 @@
       "daily": false,
       "expect_ga": null,
       "check_ad": false,
-      "placeholder": true
+      "placeholder": true,
+      "maintainer": "grok"
     },
     {
       "name": "web25 保留中",
@@ -322,7 +347,8 @@
       "daily": false,
       "expect_ga": null,
       "check_ad": false,
-      "placeholder": true
+      "placeholder": true,
+      "maintainer": "grok"
     },
     {
       "name": "艾多美彰化田尾人人教育中心（A 版）",
@@ -330,7 +356,8 @@
       "repo": "atomy-tianwei-renren",
       "intro": "艾多美彰化田尾人人教育中心網站，介紹共學、中心自取與團隊互助交流空間。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "艾多美彰化田尾人人教育中心（M 版）",
@@ -338,7 +365,8 @@
       "repo": "atomy-tianwei-center",
       "intro": "艾多美彰化田尾人人教育中心的地方教育與活動資訊站，分享課程、聚會與公益活動。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "月光如玉農場",
@@ -346,7 +374,8 @@
       "repo": "moonjade",
       "intro": "高雄杉林的文學農場，結合余光中詩詞、書畫藝術與杉林四季農產。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "馬來西亞燕窩",
@@ -354,7 +383,8 @@
       "repo": "malaysia-birdnest-miaoli",
       "intro": "馬來西亞燕窩苗栗門市，介紹手工乾挑金絲燕盞與每日鮮燉燕窩。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "馬來西亞貓山王榴槤",
@@ -362,7 +392,8 @@
       "repo": "musangking-miaoli",
       "intro": "馬來西亞貓山王榴槤苗栗門市，介紹樹上完熟 D197 瞬凍鮮果、純果肉與冰淇淋。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "5050微工作",
@@ -370,7 +401,8 @@
       "repo": "5050-micro-work",
       "intro": "運用勞動部 5050 計畫，為中高齡與退休族媒合每週 10 至 16 小時的彈性微工作。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "第二大腦｜2027 課程總表",
@@ -378,7 +410,8 @@
       "repo": null,
       "intro": "第二大腦學院 2027 年百工百業 AI 工作流課程總表，列出各月份課程內容。",
       "category": "教育/場地",
-      "section": "muse"
+      "section": "lianzhi",
+      "maintainer": "muse"
     },
     {
       "name": "婦女再就業｜課程總表",
@@ -386,7 +419,8 @@
       "repo": null,
       "intro": "婦女再就業計畫的跨領域實務課程總表，列出 AI 電商、美容、清潔等課程。",
       "category": "教育/場地",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "創業貸款比較指南",
@@ -394,7 +428,8 @@
       "repo": null,
       "intro": "比較青年創業貸款與微型創業鳳凰貸款的條件、額度與申請方式。",
       "category": "補助",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "台灣新住民產業協會（Google Sites）",
@@ -402,7 +437,8 @@
       "repo": null,
       "intro": "台灣新住民產業協會官方網站，介紹協會宗旨、活動與新住民產業交流。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "台灣新住民產業協會",
@@ -410,7 +446,8 @@
       "repo": null,
       "intro": "台灣新住民產業協會自訂網域官網，介紹協會、課程與計畫成果。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "貓裏紅茶",
@@ -418,7 +455,8 @@
       "repo": null,
       "intro": "苗栗特色茶品貓裏紅茶的品牌電商官網，介紹茶品特色與在地茶區。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "新住民好物網",
@@ -426,7 +464,8 @@
       "repo": null,
       "intro": "新住民與在地小農特色商品購物平台，匯集農特產品、伴手禮與手工藝品。",
       "category": "其他",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "新女力傳媒",
@@ -434,7 +473,8 @@
       "repo": null,
       "intro": "聚焦新住民女性的媒體網站，報導女性創業故事與相關活動資訊。",
       "category": "新聞",
-      "section": "muse"
+      "section": "muse",
+      "maintainer": "muse"
     },
     {
       "name": "雲端共創・嘉惠頭家",
@@ -442,7 +482,8 @@
       "repo": null,
       "intro": "雲嘉微型企業雲端商城的統一入口網站，介紹頭家故事與各店家入口。",
       "category": "其他",
-      "section": "monitor"
+      "section": "monitor",
+      "maintainer": "monitor"
     }
   ]
 }

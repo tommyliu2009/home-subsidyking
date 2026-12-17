@@ -8,7 +8,7 @@ export PATH=$PATH:/usr/local/bin
 cd /workspace/home-portal || exit 1
 exec 9>/tmp/home_portal.lock
 flock -n 9 || { echo "另一個 home_run.sh 正在執行，略過"; exit 0; }
-git pull -q --rebase origin main 2>/dev/null || echo "WARN git pull 失敗或尚無遠端"
+git pull -q --rebase origin main || echo "WARN git pull 失敗"
 python3 build_home.py "$@"
 rc=$?
 [ $rc -eq 0 ] || { echo "ERROR build_home.py 結束碼 $rc"; exit $rc; }

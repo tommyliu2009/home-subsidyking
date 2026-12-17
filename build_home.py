@@ -344,7 +344,7 @@ sig = json.dumps([[s['url'], s['name'], s['intro'], s['section'], s['category'],
 idx = os.path.join(SITE, 'index.html')
 if prev.get('sig') == sig and os.path.exists(idx):
     m = re.search(r'更新時間：([0-9-]+ [0-9:]+)', open(idx, encoding='utf8').read())
-    if m: stamp = m.group(1); page = re.sub(r'更新時間：[^<（]+', '更新時間：' + stamp + ' ', page)
+    if m: stamp = m.group(1); page = re.sub(r'更新時間：[^<（]+', '更新時間：' + stamp, page)
 os.makedirs(SITE, exist_ok=True)
 open(idx, 'w', encoding='utf8').write(page)
 open(os.path.join(SITE, 'CNAME'), 'w').write(HOST + '\n')
@@ -357,7 +357,15 @@ for sec in ('grok', 'muse', 'monitor', 'other'):
     llms += [f'## {SEC_LABEL[sec]}', ''] + [f'- [{s["name"]}]({s["url"]})：{s["intro"]}' for s in ss] + ['']
 llms += ['## 維護', '', '維護：仁禾管理顧問']
 open(os.path.join(SITE, 'llms.txt'), 'w', encoding='utf8').write('\n'.join(llms) + '\n')
-status = {'generated': stamp, 'counts': counts, 'sites': [dict(name=s['name'], url=s['url'], section=s['section'], **results[s['url']]) for s in sites]}
+def stable(r):
+    return {k: v for k, v in r.items() if k not in ('checked', 'secs')}
+status = {'generated': stamp, 'counts': counts, 'sites': [dict(name=s['name'], url=s['url'], section=s['section'], **stable(results[s['url']])) for s in sites]}
+sp = os.path.join(SITE, 'status.json')
+if os.path.exists(sp):
+    try:
+        oldst = json.load(open(sp, encoding='utf8'))
+        if oldst.get('sites') == status['sites'] and oldst.get('counts') == counts: status['generated'] = oldst.get('generated', stamp)
+    except Exception: pass
 json.dump(status, open(os.path.join(SITE, 'status.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
 json.dump({'lights': {s['url']: results[s['url']]['light'] for s in sites}, 'listed': sorted(cur_urls),
            'discovered_unlisted': [r for r, _ in new_found] if disc is not None else prev.get('discovered_unlisted', []),

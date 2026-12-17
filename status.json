@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-18 01:48",
+ "generated": "2026-12-18 03:12",
  "counts": {
-  "green": 36,
-  "yellow": 4,
+  "green": 39,
+  "yellow": 2,
   "red": 1
  },
  "sites": [
@@ -109,8 +109,20 @@
    "http": 200,
    "cert_expires": "2027-03-15",
    "https_ok": true,
-   "updated": "2026-12-17 18:29",
+   "updated": "2026-12-18 02:38",
    "updated_label": "資料更新",
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "標案競爭情報",
+   "url": "https://web6.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-18",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
    "light": "green",
    "notes": []
   },
@@ -185,8 +197,7 @@
    "updated_label": null,
    "light": "red",
    "notes": [
-    "憑證未核發或不相符，瀏覽器會顯示不安全警告",
-    "缺少 GA G-7374EDFKBH"
+    "憑證未核發或不相符，瀏覽器會顯示不安全警告"
    ]
   },
   {
@@ -198,10 +209,8 @@
    "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "yellow",
-   "notes": [
-    "缺少 GA G-7374EDFKBH"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "台灣不動產市場觀察",
@@ -212,10 +221,8 @@
    "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "yellow",
-   "notes": [
-    "缺少 GA G-7374EDFKBH"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "台灣課程網",

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18 01:24",
+ "generated": "2026-12-18 01:48",
  "counts": {
   "green": 36,
   "yellow": 4,
@@ -218,7 +218,7 @@
    ]
   },
   {
-   "name": "課程王",
+   "name": "台灣課程網",
    "url": "https://web21.subsidyking.tw/",
    "section": "grok",
    "http": 200,

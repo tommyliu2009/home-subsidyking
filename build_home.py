@@ -215,18 +215,12 @@ def card(s):
     host = urlparse(s['url']).hostname
     path = urlparse(s['url']).path.rstrip('/')
     show_host = host + (path if 'github.io' in host or 'sites.google.com' in host else '')
-    upd = r.get('updated') or '頁面未顯示'
-    https = 'HTTPS 正常' if r.get('https_ok') else 'HTTPS 憑證問題'
     notes = ''
     if L != 'green' and r['notes']:
-        notes = f'<p class="note n-{L}">⚠ ' + esc('；'.join(r['notes'])) + '</p>'
-    search = ' '.join([s['name'], s['intro'], s['category'], WHO_LABEL.get(s.get('maintainer', s['section']), ''), show_host]).lower()
-    return f'''<article class="card l-{L}" data-s="{esc(search)}" data-light="{L}" data-href="{esc(s['url'])}">
-<div class="ch"><span class="dot" title="{LIGHT_TXT[L]}" aria-label="狀態：{LIGHT_TXT[L]}"></span><h3><a href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(s['name'])}</a></h3><span class="badge b-{L}">{LIGHT_TXT[L]}</span></div>
-<p class="intro">{esc(s['intro'])}</p>
-<p class="meta"><span><a class="dom" href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(show_host)}</a></span><span>HTTP {esc(r.get('http') or '—')}</span><span>{esc(https)}</span></p>
-<p class="meta"><span>資料更新：{esc(upd)}</span><span class="who">{esc(WHO_LABEL.get(s.get('maintainer', s['section']), ''))}</span></p>
-{notes}
+        notes = '\n<p class="note n-' + L + '">⚠ ' + esc('；'.join(r['notes'])) + '</p>'
+    return f'''<article class="card l-{L}" data-light="{L}" data-href="{esc(s['url'])}">
+<div class="ch"><span class="dot" title="{LIGHT_TXT[L]}" aria-label="狀態：{LIGHT_TXT[L]}"></span><h3><a href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(s['name'])}</a></h3><a class="dom" href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(show_host)}</a></div>
+<p class="intro">{esc(s['intro'])}</p>{notes}
 </article>'''
 
 def section_html(sec, title, desc):
@@ -239,7 +233,7 @@ def section_html(sec, title, desc):
             if g: groups.append((c, g))
     else:
         groups.append((None, ss))
-    out = [f'<section class="sec" id="{sec}"><h2>{esc(title)} <small>{len(ss)} 站</small></h2><p class="sd">{esc(desc)}</p>']
+    out = [f'<section class="sec" id="{sec}"><h2>{esc(title)} <small>{len(ss)} 站</small></h2>']
     for c, g in groups:
         if c: out.append(f'<h3 class="cat">{esc(c)} <small>{len(g)} 站</small></h3>')
         out.append('<div class="grid">' + '\n'.join(card(s) for s in g) + '</div>')
@@ -251,47 +245,30 @@ stamp = NOW.strftime('%Y-%m-%d %H:%M')
 
 CSS = '''
 :root{--bg:#fbf5ec;--card:#fffaf3;--ink:#3b2618;--muted:#7a5a42;--amber:#d98a1f;--terra:#b5532a;--deep:#7a3418;--line:#ecd9c2;--red:#c0392b;--yellow:#e0a100;--green:#3a9a3a}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;line-height:1.6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:13px;line-height:1.45}
 a{color:var(--deep)}
-header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:28px 16px 24px}
-.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
-header.top h1{margin:0 0 6px;font-size:1.9rem}header.top p{margin:0;opacity:.95}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.stat{background:rgba(255,255,255,.18);border-radius:10px;padding:6px 12px;font-size:.95rem}
-.dot{display:inline-block;width:14px;height:14px;border-radius:50%;flex:none;box-shadow:0 0 0 2px rgba(0,0,0,.06)}
-.stat .dot{margin-right:6px;vertical-align:-2px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 14px}
+header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:10px 0}
+.hrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+header.top h1{margin:0;font-size:1.3rem}
+.stats{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.85rem;opacity:.97}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.stats .dot{margin-right:4px;vertical-align:-1px}
 .l-green .dot,.dot.green{background:var(--green)}.l-yellow .dot,.dot.yellow{background:var(--yellow)}.l-red .dot,.dot.red{background:var(--red)}
-.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:18px auto 4px}
-.tools input{flex:1 1 240px;padding:10px 14px;border:2px solid var(--line);border-radius:10px;font-size:1rem;background:#fff}
-.tools button{border:2px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;color:var(--ink);font-size:.95rem}
-.tools button.on{background:var(--terra);border-color:var(--terra);color:#fff}
-nav.jump{margin:8px auto 0;display:flex;flex-wrap:wrap;gap:8px}nav.jump a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;text-decoration:none;font-size:.92rem}
-.sec{margin:26px auto 0}.sec h2{color:var(--deep);border-left:6px solid var(--amber);padding-left:10px;margin:0 0 4px}.sec h2 small,.cat small{color:var(--muted);font-weight:normal;font-size:.85rem}
-.sd{margin:0 0 10px;color:var(--muted);font-size:.95rem}
-.cat{margin:16px 0 8px;color:var(--terra);font-size:1.1rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
-.card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--amber);border-radius:12px;padding:14px;box-shadow:0 1px 3px rgba(90,50,20,.06)}
-.card.l-red{border-top-color:var(--red)}.card.l-yellow{border-top-color:var(--yellow)}
-.ch{display:flex;align-items:center;gap:8px}.ch h3{margin:0;font-size:1.08rem;flex:1}.ch h3 a{text-decoration:none}.ch h3 a::after{content:'';position:absolute;inset:0;border-radius:12px}.card:hover{box-shadow:0 3px 10px rgba(90,50,20,.16)}.dom{position:relative;z-index:1}.card a:focus-visible{outline:2px solid var(--terra)}
-.badge{font-size:.78rem;border-radius:999px;padding:1px 9px;color:#fff}.b-green{background:var(--green)}.b-yellow{background:#b88200}.b-red{background:var(--red)}
-.intro{margin:8px 0;font-size:.95rem}
-.meta{margin:2px 0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.82rem;color:var(--muted)}
-.who{background:#f4e3cc;border-radius:6px;padding:0 6px}
-.note{margin:8px 0 0;font-size:.86rem;border-radius:8px;padding:6px 9px}
+.sec{margin:14px auto 0}.sec h2{color:var(--deep);border-left:4px solid var(--amber);padding-left:8px;margin:0 0 6px;font-size:1.05rem}.sec h2 small,.cat small{color:var(--muted);font-weight:normal;font-size:.8rem}
+.cat{margin:8px 0 5px;color:var(--terra);font-size:.92rem}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:7px 9px}
+.card.l-green{border-left-color:var(--green)}.card.l-red{border-left-color:var(--red)}.card.l-yellow{border-left-color:var(--yellow)}
+.ch{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.ch h3{margin:0;font-size:.95rem}.ch h3 a{text-decoration:none}.ch h3 a::after{content:'';position:absolute;inset:0;border-radius:8px}.card:hover{box-shadow:0 2px 8px rgba(90,50,20,.16)}.dom{position:relative;z-index:1;margin-left:auto;font-size:.75rem;color:var(--muted);text-decoration:none;overflow-wrap:anywhere}.dom:hover{text-decoration:underline}.card a:focus-visible{outline:2px solid var(--terra)}
+.intro{margin:3px 0 0;font-size:.8rem;color:#5a3d2a}
+.note{margin:5px 0 0;font-size:.78rem;border-radius:6px;padding:3px 6px}
 .n-yellow{background:#fdf1cf;color:#6d4c00}.n-red{background:#fbe0dc;color:#8a2419}
-footer{margin-top:36px;background:#f3e4d0;border-top:3px solid var(--amber);padding:20px 0;color:var(--ink);font-size:.92rem}
-footer .ad{margin-top:8px;line-height:1.7}
-.legend{font-size:.88rem;color:var(--muted);margin:10px auto 0}
-@media (max-width:480px){header.top h1{font-size:1.5rem}.grid{grid-template-columns:1fr}.wrap{padding:0 12px}}
-'''
-
-JS = '''
-(function(){var q=document.getElementById('q'),bs=[].slice.call(document.querySelectorAll('.tools button')),f='all';
-function run(){var v=(q.value||'').trim().toLowerCase();
-document.querySelectorAll('.card').forEach(function(c){var ok=(f==='all'||c.dataset.light===f)&&(!v||c.dataset.s.indexOf(v)>=0);c.style.display=ok?'':'none';});
-document.querySelectorAll('.sec').forEach(function(s){var any=[].slice.call(s.querySelectorAll('.card')).some(function(c){return c.style.display!=='none'});s.style.display=any?'':'none';
-s.querySelectorAll('.cat').forEach(function(h){var g=h.nextElementSibling;var a=g&&[].slice.call(g.querySelectorAll('.card')).some(function(c){return c.style.display!=='none'});h.style.display=a?'':'none';if(g)g.style.display=a?'':'none';});});}
-q.addEventListener('input',run);bs.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;bs.forEach(function(x){x.classList.toggle('on',x===b)});run();});});})();
+footer{margin-top:20px;background:#f3e4d0;border-top:3px solid var(--amber);padding:12px 0;color:var(--ink);font-size:.85rem}
+footer .ad{margin-top:4px;line-height:1.6}
+@media (max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.grid{grid-template-columns:1fr}.wrap{padding:0 10px}.dom{margin-left:0}}
 '''
 
 body = '\n'.join([
@@ -320,23 +297,17 @@ page = f'''<!doctype html>
 <style>{CSS}</style>
 </head>
 <body>
-<header class="top"><div class="wrap">
+<header class="top"><div class="wrap hrow">
 <h1>網站總覽</h1>
-<p>建立與維護的網站，以及合作夥伴維護、巡查中的網站，共 {len(sites)} 站。點任一張卡片即可在新分頁開啟該網站。</p>
-<div class="stats"><span class="stat">更新時間：{stamp}（台北時間）</span><span class="stat"><span class="dot green"></span>正常 {counts['green']}</span><span class="stat"><span class="dot yellow"></span>注意 {counts['yellow']}</span><span class="stat"><span class="dot red"></span>異常 {counts['red']}</span></div>
+<div class="stats"><span>更新時間：{stamp}（台北時間）</span><span><span class="dot green"></span>正常 {counts['green']}</span><span><span class="dot yellow"></span>注意 {counts['yellow']}</span><span><span class="dot red"></span>異常 {counts['red']}</span></div>
 </div></header>
 <main class="wrap">
-<div class="tools"><input id="q" type="search" placeholder="搜尋網站名稱、簡介或類別" aria-label="搜尋網站">
-<button data-f="all" class="on">全部</button><button data-f="green">正常</button><button data-f="yellow">注意</button><button data-f="red">異常</button></div>
-<nav class="jump"><a href="#grok">Grok Bot 維護</a><a href="#lianzhi">聯智網站</a><a href="#muse">Muse 維護</a><a href="#monitor">只監看</a></nav>
-<p class="legend">燈號說明：綠燈＝正常；黃燈＝小問題（資料較久未更新、憑證提醒、缺少 GA 或廣告、回應慢、保留中）；紅燈＝打不開或重大錯誤（含 HTTPS 憑證失效）。狀態每天自動檢查更新。</p>
 {body}
 </main>
 <footer><div class="wrap">
 <div>維護：仁禾管理顧問</div>
 <div class="ad">仁禾管理顧問<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
 </div></footer>
-<script>{JS}</script>
 </body>
 </html>
 '''

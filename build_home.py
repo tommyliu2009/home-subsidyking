@@ -242,16 +242,17 @@ def section_html(sec, title, desc):
 
 counts = {k: sum(1 for s in sites if results[s['url']]['light'] == k) for k in ('green', 'yellow', 'red')}
 stamp = NOW.strftime('%Y-%m-%d %H:%M')
+short = stamp[5:].replace('-', '/')
 
 CSS = '''
 :root{--bg:#fbf5ec;--card:#fffaf3;--ink:#3b2618;--muted:#7a5a42;--amber:#d98a1f;--terra:#b5532a;--deep:#7a3418;--line:#ecd9c2;--red:#c0392b;--yellow:#e0a100;--green:#3a9a3a}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:13px;line-height:1.45}
 a{color:var(--deep)}
 .wrap{max-width:1320px;margin:0 auto;padding:0 14px}
-header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:10px 0}
-.hrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
-header.top h1{margin:0;font-size:1.3rem}
-.stats{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.85rem;opacity:.97}
+header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:5px 0}
+.hrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px}
+header.top h1{margin:0;font-size:1.2rem;line-height:1.3}
+.stats{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;font-size:.78rem;opacity:.95}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .stats .dot{margin-right:4px;vertical-align:-1px}
 .l-green .dot,.dot.green{background:var(--green)}.l-yellow .dot,.dot.yellow{background:var(--yellow)}.l-red .dot,.dot.red{background:var(--red)}
@@ -297,10 +298,7 @@ page = f'''<!doctype html>
 <style>{CSS}</style>
 </head>
 <body>
-<header class="top"><div class="wrap hrow">
-<h1>網站總覽</h1>
-<div class="stats"><span>更新時間：{stamp}（台北時間）</span><span><span class="dot green"></span>正常 {counts['green']}</span><span><span class="dot yellow"></span>注意 {counts['yellow']}</span><span><span class="dot red"></span>異常 {counts['red']}</span></div>
-</div></header>
+<header class="top" data-stamp="{stamp}"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 {short}</span><span title="正常"><span class="dot green"></span>{counts['green']}</span><span title="注意"><span class="dot yellow"></span>{counts['yellow']}</span><span title="異常"><span class="dot red"></span>{counts['red']}</span></span></div></header>
 <main class="wrap">
 {body}
 </main>
@@ -317,8 +315,12 @@ sig = json.dumps([[s['url'], s['name'], s['intro'], s['section'], s['category'],
                    results[s['url']].get('updated'), results[s['url']].get('http'), results[s['url']].get('https_ok')] for s in sites], ensure_ascii=False)
 idx = os.path.join(SITE, 'index.html')
 if prev.get('sig') == sig and os.path.exists(idx):
-    m = re.search(r'更新時間：([0-9-]+ [0-9:]+)', open(idx, encoding='utf8').read())
-    if m: stamp = m.group(1); page = re.sub(r'更新時間：[^<（]+', '更新時間：' + stamp, page)
+    old_html = open(idx, encoding='utf8').read()
+    m = re.search(r'data-stamp="([0-9-]+ [0-9:]+)"', old_html) or re.search(r'更新時間：([0-9-]+ [0-9:]+)', old_html)
+    if m:
+        stamp = m.group(1); short = stamp[5:].replace('-', '/')
+        page = re.sub(r'data-stamp="[^"]*"', 'data-stamp="' + stamp + '"', page)
+        page = re.sub(r'<span>更新 [^<]*</span>', '<span>更新 ' + short + '</span>', page)
 os.makedirs(SITE, exist_ok=True)
 open(idx, 'w', encoding='utf8').write(page)
 open(os.path.join(SITE, 'CNAME'), 'w').write(HOST + '\n')

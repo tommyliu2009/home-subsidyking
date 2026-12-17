@@ -18,10 +18,10 @@
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;font-size:13px;line-height:1.45}
 a{color:var(--deep)}
 .wrap{max-width:1320px;margin:0 auto;padding:0 14px}
-header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:10px 0}
-.hrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
-header.top h1{margin:0;font-size:1.3rem}
-.stats{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:.85rem;opacity:.97}
+header.top{background:linear-gradient(135deg,#c8642a,#e2a13a);color:#fff;padding:5px 0}
+.hrow{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px}
+header.top h1{margin:0;font-size:1.2rem;line-height:1.3}
+.stats{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:0 10px;font-size:.78rem;opacity:.95}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .stats .dot{margin-right:4px;vertical-align:-1px}
 .l-green .dot,.dot.green{background:var(--green)}.l-yellow .dot,.dot.yellow{background:var(--yellow)}.l-red .dot,.dot.red{background:var(--red)}
@@ -42,10 +42,7 @@ footer .ad{margin-top:4px;line-height:1.6}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap hrow">
-<h1>網站總覽</h1>
-<div class="stats"><span>更新時間：2026-12-18 01:48（台北時間）</span><span><span class="dot green"></span>正常 36</span><span><span class="dot yellow"></span>注意 4</span><span><span class="dot red"></span>異常 1</span></div>
-</div></header>
+<header class="top" data-stamp="2026-12-18 01:48"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 12/18 01:48</span><span title="正常"><span class="dot green"></span>36</span><span title="注意"><span class="dot yellow"></span>4</span><span title="異常"><span class="dot red"></span>1</span></span></div></header>
 <main class="wrap">
 <section class="sec" id="grok"><h2>Grok Bot 維護的網站 <small>24 站</small></h2>
 <h3 class="cat">補助 <small>8 站</small></h3>

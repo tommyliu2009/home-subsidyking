@@ -6,7 +6,6 @@
   "grantking.subsidyking.tw",
   "web6.subsidyking.tw",
   "web8.subsidyking.tw",
-  "web9.subsidyking.tw",
   "web10.subsidyking.tw",
   "web11.subsidyking.tw",
   "web12.subsidyking.tw",
@@ -413,6 +412,15 @@
    "repo": "5050-micro-work",
    "intro": "運用勞動部 5050 計畫，為中高齡與退休族媒合每週 10 至 16 小時的彈性微工作。",
    "category": "其他",
+   "section": "muse",
+   "maintainer": "muse"
+  },
+  {
+   "name": "小人提情報站",
+   "url": "https://web9.subsidyking.tw/",
+   "repo": "xiaorenti-info",
+   "intro": "白話整理勞動力發展署小型企業人力提升計畫的申請資格、流程、應備文件與課程規劃。",
+   "category": "補助",
    "section": "muse",
    "maintainer": "muse"
   },

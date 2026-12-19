@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19 07:02",
+ "generated": "2026-12-19 17:08",
  "counts": {
-  "green": 38,
+  "green": 39,
   "yellow": 3,
   "red": 1
  },
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-18 03:50",
+   "updated": "2026-12-19 04:00",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -269,7 +269,7 @@
    "http": 200,
    "cert_expires": "2027-01-22",
    "https_ok": true,
-   "updated": "2026-12-18 07:54",
+   "updated": "2026-12-19 08:29",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []
@@ -404,6 +404,18 @@
    "section": "muse",
    "http": 200,
    "cert_expires": "2027-02-27",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "小人提情報站",
+   "url": "https://web9.subsidyking.tw/",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-03-18",
    "https_ok": true,
    "updated": null,
    "updated_label": null,

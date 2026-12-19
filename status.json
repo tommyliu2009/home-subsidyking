@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19 17:08",
+ "generated": "2026-12-20 07:00",
  "counts": {
   "green": 39,
   "yellow": 3,
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-19 04:00",
+   "updated": "2026-12-20 04:04",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-01-24",
    "https_ok": true,
-   "updated": "2026-12-19 04:00",
+   "updated": "2026-12-20 04:04",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -37,7 +37,7 @@
    "http": 200,
    "cert_expires": "2027-03-17",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -49,7 +49,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -61,7 +61,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-19 05:35",
+   "updated": "2026-12-20 05:35",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -73,7 +73,7 @@
    "http": 200,
    "cert_expires": "2027-03-14",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -85,7 +85,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -101,7 +101,7 @@
    "updated_label": "最後核對日",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-16（3 天未更新）"
+    "資料停在 2026-12-16（4 天未更新）"
    ]
   },
   {
@@ -135,7 +135,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -147,7 +147,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -159,7 +159,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -171,7 +171,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -183,7 +183,7 @@
    "http": 200,
    "cert_expires": "2027-03-05",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "產生日",
    "light": "green",
    "notes": []
@@ -245,7 +245,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []

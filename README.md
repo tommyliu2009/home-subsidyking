@@ -1,6 +1,6 @@
 # home.subsidyking.tw 總首頁
 
-仁禾管理顧問建立、維護與巡查的網站總覽。每天由 /workspace/home-portal/home_run.sh 重新檢查各站並更新燈號。
+仁禾資訊管理建立、維護與巡查的網站總覽。每天由 /workspace/home-portal/home_run.sh 重新檢查各站並更新燈號。
 
 - sites.json：網站清單（人工維護：站名、簡介、類別、維護者、是否每日更新、應有的 GA）。新增或移除網站改這個檔。
 - build_home.py：探索 GitHub Pages、逐站檢查、產生 index.html / status.json / robots.txt / sitemap.xml / llms.txt。

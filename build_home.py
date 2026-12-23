@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""build_home.py —— home.subsidyking.tw 總首頁產生器（仁禾管理顧問）
+"""build_home.py —— home.subsidyking.tw 總首頁產生器（仁禾資訊管理）
 1. 讀 sites.json（人工維護清單）＋ GitHub Pages 自訂網域，找出新出現／消失的網站
 2. 逐站檢查：HTTPS 狀態碼、憑證、頁面顯示的更新日期、GA、仁禾廣告、指定資源、回應時間（每站間隔，逾時 20 秒）
 3. 產生 site/index.html、status.json、robots.txt、sitemap.xml、llms.txt
@@ -303,8 +303,8 @@ page = f'''<!doctype html>
 {body}
 </main>
 <footer><div class="wrap">
-<div>維護：仁禾管理顧問</div>
-<div class="ad">仁禾管理顧問<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
+<div>維護：仁禾資訊管理</div>
+<div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
 </div></footer>
 </body>
 </html>
@@ -331,7 +331,7 @@ for sec in SECTIONS:
     ss = [s for s in sites if s['section'] == sec]
     if not ss: continue
     llms += [f'## {SEC_LABEL[sec]}', ''] + [f'- [{s["name"]}]({s["url"]})：{s["intro"]}' for s in ss] + ['']
-llms += ['## 維護', '', '維護：仁禾管理顧問']
+llms += ['## 維護', '', '維護：仁禾資訊管理']
 open(os.path.join(SITE, 'llms.txt'), 'w', encoding='utf8').write('\n'.join(llms) + '\n')
 def stable(r):
     return {k: v for k, v in r.items() if k not in ('checked', 'secs')}

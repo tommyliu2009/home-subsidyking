@@ -276,10 +276,10 @@
    "maintainer": "grok"
   },
   {
-   "name": "仁禾管理顧問",
+   "name": "仁禾資訊管理",
    "url": "https://web18.subsidyking.tw/",
    "repo": "renhe",
-   "intro": "仁禾管理顧問官網，提供政府補助計畫、政府標案、節能企劃與企業 AI 轉型顧問服務。",
+   "intro": "仁禾資訊管理官網，提供政府補助計畫、政府標案、節能企劃與企業 AI 轉型顧問服務。",
    "category": "仁禾",
    "section": "grok",
    "daily": false,

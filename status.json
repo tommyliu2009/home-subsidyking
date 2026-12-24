@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24 07:07",
+ "generated": "2026-12-25 07:01",
  "counts": {
   "green": 39,
   "yellow": 3,
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-24 04:01",
+   "updated": "2026-12-25 03:59",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-01-24",
    "https_ok": true,
-   "updated": "2026-12-24 04:01",
+   "updated": "2026-12-25 03:59",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -37,7 +37,7 @@
    "http": 200,
    "cert_expires": "2027-03-17",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -49,7 +49,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -61,7 +61,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-24 05:35",
+   "updated": "2026-12-25 05:35",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -73,7 +73,7 @@
    "http": 200,
    "cert_expires": "2027-03-14",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -85,7 +85,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -101,7 +101,7 @@
    "updated_label": "最後核對日",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-16（8 天未更新）"
+    "資料停在 2026-12-16（9 天未更新）"
    ]
   },
   {
@@ -135,7 +135,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -147,7 +147,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -159,7 +159,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -171,7 +171,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -183,7 +183,7 @@
    "http": 200,
    "cert_expires": "2027-03-05",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "產生日",
    "light": "green",
    "notes": []
@@ -245,7 +245,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-24",
+   "updated": "2026-12-25",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -267,9 +267,9 @@
    "url": "https://web23.subsidyking.tw/",
    "section": "grok",
    "http": 200,
-   "cert_expires": "2027-01-22",
+   "cert_expires": "2027-03-24",
    "https_ok": true,
-   "updated": "2026-12-23 07:53",
+   "updated": "2026-12-24 07:57",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []
@@ -281,7 +281,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-23",
+   "updated": "2026-12-25",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []

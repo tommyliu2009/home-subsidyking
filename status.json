@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-27 02:07",
+ "generated": "2026-12-27 02:37",
  "counts": {
-  "green": 40,
+  "green": 41,
   "yellow": 4,
   "red": 1
  },
@@ -339,6 +339,18 @@
    "notes": [
     "保留中，尚無正式內容"
    ]
+  },
+  {
+   "name": "政策商機解讀網",
+   "url": "https://web30.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-27",
+   "https_ok": true,
+   "updated": "2026-12-27 02:35",
+   "updated_label": "最後更新",
+   "light": "green",
+   "notes": []
   },
   {
    "name": "艾多美彰化田尾人人教育中心（A 版）",

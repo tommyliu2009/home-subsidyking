@@ -362,6 +362,18 @@
    "maintainer": "grok"
   },
   {
+   "name": "政策商機解讀網",
+   "url": "https://web30.subsidyking.tw/",
+   "repo": "policy-opportunity",
+   "intro": "追蹤中央與全臺 22 縣市首長施政、政見與產業政策，轉譯為補助、標案與商業模式商機情報，並區分正式公告與前期規劃構想。",
+   "category": "補助",
+   "section": "grok",
+   "daily": false,
+   "expect_ga": "G-7374EDFKBH",
+   "check_ad": true,
+   "maintainer": "grok"
+  },
+  {
    "name": "艾多美彰化田尾人人教育中心（A 版）",
    "url": "https://tommyliu2009.github.io/atomy-tianwei-renren/",
    "repo": "atomy-tianwei-renren",

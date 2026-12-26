@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-26 07:05",
+ "generated": "2026-12-27 02:07",
  "counts": {
-  "green": 38,
+  "green": 40,
   "yellow": 4,
   "red": 1
  },
@@ -23,7 +23,7 @@
    "url": "https://www.grantking.tw/",
    "section": "grok",
    "http": 200,
-   "cert_expires": "2027-01-24",
+   "cert_expires": "2027-03-26",
    "https_ok": true,
    "updated": "2026-12-26 04:01",
    "updated_label": "資料更新",
@@ -101,7 +101,7 @@
    "updated_label": "最後核對日",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-16（10 天未更新）"
+    "資料停在 2026-12-16（11 天未更新）"
    ]
   },
   {
@@ -115,7 +115,7 @@
    "updated_label": "資料更新",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-23（3 天未更新）"
+    "資料停在 2026-12-23（4 天未更新）"
    ]
   },
   {
@@ -271,7 +271,7 @@
    "http": 200,
    "cert_expires": "2027-03-24",
    "https_ok": true,
-   "updated": "2026-12-25 07:54",
+   "updated": "2026-12-26 07:58",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []
@@ -305,7 +305,7 @@
    "url": "https://www.2ndbrain.tw/",
    "section": "lianzhi",
    "http": 200,
-   "cert_expires": "2027-01-24",
+   "cert_expires": "2027-03-26",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -514,6 +514,30 @@
    "section": "muse",
    "http": 200,
    "cert_expires": "2027-03-20",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "百官圖",
+   "url": "https://web28.subsidyking.tw/",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-03-25",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "苗栗創業基地",
+   "url": "https://web29.subsidyking.tw/",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-03-25",
    "https_ok": true,
    "updated": null,
    "updated_label": null,

@@ -497,6 +497,24 @@
    "maintainer": "muse"
   },
   {
+   "name": "百官圖",
+   "url": "https://web28.subsidyking.tw/",
+   "repo": "baiguan-tu",
+   "intro": "百官圖｜政府官員公開職務資訊與來源資料庫。",
+   "category": "其他",
+   "section": "muse",
+   "maintainer": "muse"
+  },
+  {
+   "name": "苗栗創業基地",
+   "url": "https://web29.subsidyking.tw/",
+   "repo": "miaoli-chuangye-jidi",
+   "intro": "新住民及二代創業基地-苗栗。",
+   "category": "其他",
+   "section": "muse",
+   "maintainer": "muse"
+  },
+  {
    "name": "雲端共創・嘉惠頭家",
    "url": "https://1yun.com.tw/",
    "repo": null,

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28 01:27",
+ "generated": "2026-12-28 04:35",
  "counts": {
-  "green": 53,
+  "green": 54,
   "yellow": 11,
   "red": 1
  },
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28 01:01",
+   "updated": "2026-12-28 04:01",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-28 01:01",
+   "updated": "2026-12-28 04:01",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -49,7 +49,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -137,7 +137,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -175,6 +175,18 @@
    "https_ok": true,
    "updated": "2026-12-27",
    "updated_label": "資料更新",
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "無人機商機新聞網",
+   "url": "https://web32.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-28",
+   "https_ok": true,
+   "updated": "2026-12-28 04:35",
+   "updated_label": "最後更新",
    "light": "green",
    "notes": []
   },
@@ -371,7 +383,7 @@
    "http": 200,
    "cert_expires": "2027-03-28",
    "https_ok": true,
-   "updated": "2026-12-28 01:01",
+   "updated": "2026-12-28 04:01",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -561,13 +573,13 @@
    "url": "https://www.facebook.com/profile.php?id=979571148572620",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -575,13 +587,13 @@
    "url": "https://www.facebook.com/profile.php?id=630933743429154",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -589,13 +601,13 @@
    "url": "https://www.facebook.com/profile.php?id=513581538499574",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -603,13 +615,13 @@
    "url": "https://www.facebook.com/profile.php?id=618426938011707",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -617,13 +629,13 @@
    "url": "https://www.facebook.com/profile.php?id=1449126871623153",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -631,13 +643,13 @@
    "url": "https://www.facebook.com/profile.php?id=61597555120386",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -645,13 +657,13 @@
    "url": "https://www.facebook.com/buzhubaihua",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-04",
+   "cert_expires": "2027-01-05",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {

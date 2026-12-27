@@ -203,6 +203,18 @@
       "maintainer": "grok"
     },
     {
+      "name": "無人機商機新聞網",
+      "url": "https://web32.subsidyking.tw/",
+      "repo": "drone-news",
+      "intro": "每日彙整全球與台灣無人機產業與市場商機、多元應用、教育與培訓、國際焦點與前瞻技術新聞，外語新聞提供繁體中文標題與摘要，附原文連結。",
+      "category": "新聞媒體",
+      "section": "grok",
+      "daily": true,
+      "expect_ga": "G-7374EDFKBH",
+      "check_ad": true,
+      "maintainer": "grok"
+    },
+    {
       "name": "政府金流網",
       "url": "https://moneyflow.tw/",
       "repo": "govflow",

@@ -17,7 +17,7 @@ TODAY = NOW.date()
 UA = 'Mozilla/5.0 (compatible; RenheHomePortal/1.0; +https://home.subsidyking.tw/)'
 HOST = 'home.subsidyking.tw'
 BASE = 'https://' + HOST + '/'
-CATS = ['補助', '標案', '新聞', '金流/股票', '教育/場地', '仁禾', '其他']
+CATS = ['補助資源', '政策與政府情報', '政府標案', '新聞媒體', '金融與不動產', '勞動與法規', '課程與場地', '協會與公益', '品牌與電商', '公司與保留站', '其他']  # 2026-12-27 分類細分
 SEC_LABEL = {'grok': 'Grok Bot 維護', 'lianzhi': '聯智網站', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
 WHO_LABEL = {'grok': 'Grok Bot 維護', 'muse': 'Muse 維護', 'monitor': '只監看'}
 SECTIONS = ['grok', 'lianzhi', 'muse', 'monitor', 'other']
@@ -218,7 +218,7 @@ def card(s):
     notes = ''
     if L != 'green' and r['notes']:
         notes = '\n<p class="note n-' + L + '">⚠ ' + esc('；'.join(r['notes'])) + '</p>'
-    return f'''<article class="card l-{L}" data-light="{L}" data-href="{esc(s['url'])}">
+    return f'''<article class="card l-{L}" data-light="{L}" data-cat="{esc(s['category'])}" data-href="{esc(s['url'])}">
 <div class="ch"><span class="dot" title="{LIGHT_TXT[L]}" aria-label="狀態：{LIGHT_TXT[L]}"></span><h3><a href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(s['name'])}</a></h3><a class="dom" href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(show_host)}</a></div>
 <p class="intro">{esc(s['intro'])}</p>{notes}
 </article>'''
@@ -227,12 +227,10 @@ def section_html(sec, title, desc):
     ss = [s for s in sites if s['section'] == sec]
     if not ss: return ''
     groups = []
-    if sec == 'grok':
-        for c in CATS:
-            g = [s for s in ss if s['category'] == c]
-            if g: groups.append((c, g))
-    else:
-        groups.append((None, ss))
+    order = CATS + sorted({s['category'] for s in ss} - set(CATS))
+    for c in order:
+        g = [s for s in ss if s['category'] == c]
+        if g: groups.append((c, g))
     out = [f'<section class="sec" id="{sec}"><h2>{esc(title)} <small>{len(ss)} 站</small></h2>']
     for c, g in groups:
         if c: out.append(f'<h3 class="cat">{esc(c)} <small>{len(g)} 站</small></h3>')
@@ -258,6 +256,12 @@ header.top h1{margin:0;font-size:1.2rem;line-height:1.3}
 .l-green .dot,.dot.green{background:var(--green)}.l-yellow .dot,.dot.yellow{background:var(--yellow)}.l-red .dot,.dot.red{background:var(--red)}
 .sec{margin:14px auto 0}.sec h2{color:var(--deep);border-left:4px solid var(--amber);padding-left:8px;margin:0 0 6px;font-size:1.05rem}.sec h2 small,.cat small{color:var(--muted);font-weight:normal;font-size:.8rem}
 .cat{margin:8px 0 5px;color:var(--terra);font-size:.92rem}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.filters button{font:inherit;font-size:.8rem;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--deep);border-radius:999px;padding:3px 10px}
+.filters button:hover{border-color:var(--amber)}
+.filters button[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
+.filters button:focus-visible{outline:2px solid var(--terra)}
+.card[hidden],.grid[hidden],.cat[hidden],.sec[hidden]{display:none}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:7px 9px}
 .card.l-green{border-left-color:var(--green)}.card.l-red{border-left-color:var(--red)}.card.l-yellow{border-left-color:var(--yellow)}
@@ -300,8 +304,28 @@ page = f'''<!doctype html>
 <body>
 <header class="top" data-stamp="{stamp}"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 {short}</span><span title="正常"><span class="dot green"></span>{counts['green']}</span><span title="注意"><span class="dot yellow"></span>{counts['yellow']}</span><span title="異常"><span class="dot red"></span>{counts['red']}</span></span></div></header>
 <main class="wrap">
+<nav class="filters" aria-label="依分類篩選網站"><button type="button" data-filter="*" aria-pressed="true">全部 <small>{len(sites)}</small></button>{''.join(f'<button type="button" data-filter="{esc(c)}" aria-pressed="false">{esc(c)} <small>{sum(1 for s in sites if s["category"] == c)}</small></button>' for c in CATS if any(s['category'] == c for s in sites))}</nav>
 {body}
 </main>
+<script>
+(function(){{
+  var bar=document.querySelector('.filters'); if(!bar) return;
+  function apply(cat){{
+    bar.querySelectorAll('button').forEach(function(b){{b.setAttribute('aria-pressed', b.dataset.filter===cat ? 'true' : 'false');}});
+    document.querySelectorAll('.card').forEach(function(c){{c.hidden = !(cat==='*' || c.dataset.cat===cat);}});
+    document.querySelectorAll('.grid').forEach(function(g){{
+      var any=[].some.call(g.querySelectorAll('.card'), function(c){{return !c.hidden;}});
+      g.hidden=!any;
+      var h=g.previousElementSibling;
+      if(h && h.classList.contains('cat')) h.hidden=!any;
+    }});
+    document.querySelectorAll('.sec').forEach(function(sec){{
+      sec.hidden=![].some.call(sec.querySelectorAll('.card'), function(c){{return !c.hidden;}});
+    }});
+  }}
+  bar.addEventListener('click', function(e){{var b=e.target.closest('button'); if(b) apply(b.dataset.filter);}});
+}})();
+</script>
 <footer><div class="wrap">
 <div>維護：仁禾資訊管理</div>
 <div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>

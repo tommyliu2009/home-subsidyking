@@ -27,6 +27,12 @@ header.top h1{margin:0;font-size:1.2rem;line-height:1.3}
 .l-green .dot,.dot.green{background:var(--green)}.l-yellow .dot,.dot.yellow{background:var(--yellow)}.l-red .dot,.dot.red{background:var(--red)}
 .sec{margin:14px auto 0}.sec h2{color:var(--deep);border-left:4px solid var(--amber);padding-left:8px;margin:0 0 6px;font-size:1.05rem}.sec h2 small,.cat small{color:var(--muted);font-weight:normal;font-size:.8rem}
 .cat{margin:8px 0 5px;color:var(--terra);font-size:.92rem}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+.filters button{font:inherit;font-size:.8rem;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--deep);border-radius:999px;padding:3px 10px}
+.filters button:hover{border-color:var(--amber)}
+.filters button[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
+.filters button:focus-visible{outline:2px solid var(--terra)}
+.card[hidden],.grid[hidden],.cat[hidden],.sec[hidden]{display:none}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:7px 9px}
 .card.l-green{border-left-color:var(--green)}.card.l-red{border-left-color:var(--red)}.card.l-yellow{border-left-color:var(--yellow)}
@@ -42,214 +48,238 @@ footer .ad{margin-top:4px;line-height:1.6}
 </style>
 </head>
 <body>
-<header class="top" data-stamp="2026-12-27 07:09"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 12/27 07:09</span><span title="正常"><span class="dot green"></span>41</span><span title="注意"><span class="dot yellow"></span>4</span><span title="異常"><span class="dot red"></span>1</span></span></div></header>
+<header class="top" data-stamp="2026-12-27 15:05"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 12/27 15:05</span><span title="正常"><span class="dot green"></span>37</span><span title="注意"><span class="dot yellow"></span>6</span><span title="異常"><span class="dot red"></span>1</span></span></div></header>
 <main class="wrap">
-<section class="sec" id="grok"><h2>Grok Bot 維護的網站 <small>26 站</small></h2>
-<h3 class="cat">補助 <small>9 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://www.subsidyking.tw/">
+<nav class="filters" aria-label="依分類篩選網站"><button type="button" data-filter="*" aria-pressed="true">全部 <small>44</small></button><button type="button" data-filter="補助資源" aria-pressed="false">補助資源 <small>10</small></button><button type="button" data-filter="政策與政府情報" aria-pressed="false">政策與政府情報 <small>3</small></button><button type="button" data-filter="政府標案" aria-pressed="false">政府標案 <small>2</small></button><button type="button" data-filter="新聞媒體" aria-pressed="false">新聞媒體 <small>5</small></button><button type="button" data-filter="金融與不動產" aria-pressed="false">金融與不動產 <small>4</small></button><button type="button" data-filter="勞動與法規" aria-pressed="false">勞動與法規 <small>2</small></button><button type="button" data-filter="課程與場地" aria-pressed="false">課程與場地 <small>4</small></button><button type="button" data-filter="協會與公益" aria-pressed="false">協會與公益 <small>3</small></button><button type="button" data-filter="品牌與電商" aria-pressed="false">品牌與電商 <small>5</small></button><button type="button" data-filter="公司與保留站" aria-pressed="false">公司與保留站 <small>6</small></button></nav>
+<section class="sec" id="grok"><h2>Grok Bot 維護的網站 <small>28 站</small></h2>
+<h3 class="cat">補助資源 <small>8 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://www.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.subsidyking.tw/" target="_blank" rel="noopener">補助王</a></h3><a class="dom" href="https://www.subsidyking.tw/" target="_blank" rel="noopener">www.subsidyking.tw</a></div>
 <p class="intro">彙整中央部會、縣市政府與鄉鎮公所的補助計畫，可依截止日、對象與地區查詢。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://www.grantking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://www.grantking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.grantking.tw/" target="_blank" rel="noopener">獎補助資訊網</a></h3><a class="dom" href="https://www.grantking.tw/" target="_blank" rel="noopener">www.grantking.tw</a></div>
 <p class="intro">依主管機關、申請對象與截止日期整理中央與地方的獎勵及補助計畫，附截止日曆。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web20.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://web20.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web20.subsidyking.tw/" target="_blank" rel="noopener">研發補助王</a></h3><a class="dom" href="https://web20.subsidyking.tw/" target="_blank" rel="noopener">web20.subsidyking.tw</a></div>
 <p class="intro">整理中央型 SBIR、各縣市地方型 SBIR 與部會研發補助的開放狀態、截止日與申請階段。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web7.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://web7.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web7.subsidyking.tw/" target="_blank" rel="noopener">節能補助王</a></h3><a class="dom" href="https://web7.subsidyking.tw/" target="_blank" rel="noopener">web7.subsidyking.tw</a></div>
 <p class="intro">彙整能源署、經濟部、環境部與各縣市的節能、淨零補助，以及 ESCO 節能服務業廠商名單。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web4.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://web4.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web4.subsidyking.tw/" target="_blank" rel="noopener">減碳補助王</a></h3><a class="dom" href="https://web4.subsidyking.tw/" target="_blank" rel="noopener">web4.subsidyking.tw</a></div>
 <p class="intro">整理溫室氣體管理基金支用的補助、專案貸款與計畫，附碳費說明、簡易試算與申請攻略。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://ltc.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://ltc.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://ltc.subsidyking.tw/" target="_blank" rel="noopener">長照補助網</a></h3><a class="dom" href="https://ltc.subsidyking.tw/" target="_blank" rel="noopener">ltc.subsidyking.tw</a></div>
 <p class="intro">白話整理長照服務申請流程、四大給付額度、輔具補助上限與各縣市照管中心電話。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://10.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://10.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://10.subsidyking.tw/" target="_blank" rel="noopener">單店補助10萬</a></h3><a class="dom" href="https://10.subsidyking.tw/" target="_blank" rel="noopener">10.subsidyking.tw</a></div>
 <p class="intro">整理商業服務業單店導入 AI 與數位工具補助：資格、補助比例、上限、流程與合格服務商。</p>
 </article>
-<article class="card l-yellow" data-light="yellow" data-href="https://web26.subsidyking.tw/">
+<article class="card l-yellow" data-light="yellow" data-cat="補助資源" data-href="https://web26.subsidyking.tw/">
 <div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://web26.subsidyking.tw/" target="_blank" rel="noopener">就業安定基金分析網</a></h3><a class="dom" href="https://web26.subsidyking.tw/" target="_blank" rel="noopener">web26.subsidyking.tw</a></div>
 <p class="intro">用官方預算決算資料說明就安、就保基金的收支用途，以及就業津貼、失業給付等補助申請方式。</p>
 <p class="note n-yellow">⚠ 資料停在 2026-12-16（11 天未更新）</p>
+</article></div>
+<h3 class="cat">政策與政府情報 <small>3 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="政策與政府情報" data-href="https://moneyflow.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://moneyflow.tw/" target="_blank" rel="noopener">政府金流網</a></h3><a class="dom" href="https://moneyflow.tw/" target="_blank" rel="noopener">moneyflow.tw</a></div>
+<p class="intro">把政府預算、標案與補助資料翻成看得懂的商機，協助企業在招標公告前掌握方向。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web30.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="政策與政府情報" data-href="https://web30.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web30.subsidyking.tw/" target="_blank" rel="noopener">政策商機解讀網</a></h3><a class="dom" href="https://web30.subsidyking.tw/" target="_blank" rel="noopener">web30.subsidyking.tw</a></div>
 <p class="intro">追蹤中央與全臺 22 縣市首長施政、政見與產業政策，轉譯為補助、標案與商業模式商機情報，並區分正式公告與前期規劃構想。</p>
+</article>
+<article class="card l-yellow" data-light="yellow" data-cat="政策與政府情報" data-href="https://web28.subsidyking.tw/">
+<div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://web28.subsidyking.tw/" target="_blank" rel="noopener">百官圖</a></h3><a class="dom" href="https://web28.subsidyking.tw/" target="_blank" rel="noopener">web28.subsidyking.tw</a></div>
+<p class="intro">百官圖｜政府官員公開職務資訊與來源資料庫。</p>
+<p class="note n-yellow">⚠ 缺少 GA G-7374EDFKBH；仁禾三行廣告不完整</p>
 </article></div>
-<h3 class="cat">標案 <small>2 站</small></h3>
-<div class="grid"><article class="card l-yellow" data-light="yellow" data-href="https://www.bidking.tw/">
+<h3 class="cat">政府標案 <small>2 站</small></h3>
+<div class="grid"><article class="card l-yellow" data-light="yellow" data-cat="政府標案" data-href="https://www.bidking.tw/">
 <div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://www.bidking.tw/" target="_blank" rel="noopener">標案王</a></h3><a class="dom" href="https://www.bidking.tw/" target="_blank" rel="noopener">www.bidking.tw</a></div>
 <p class="intro">彙整政府電子採購網招標與決標公告，可依機關、縣市、預算搜尋，並提供競爭分析與訂閱。</p>
 <p class="note n-yellow">⚠ 資料停在 2026-12-23（4 天未更新）</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web6.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="政府標案" data-href="https://web6.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web6.subsidyking.tw/" target="_blank" rel="noopener">標案競爭情報</a></h3><a class="dom" href="https://web6.subsidyking.tw/" target="_blank" rel="noopener">web6.subsidyking.tw</a></div>
 <p class="intro">分析各機關與各類標案歷年得標廠商、決標金額、投標家數與集中度。</p>
 </article></div>
-<h3 class="cat">新聞 <small>4 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://news.subsidyking.tw/">
+<h3 class="cat">新聞媒體 <small>4 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="新聞媒體" data-href="https://news.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://news.subsidyking.tw/" target="_blank" rel="noopener">台灣政府補助新聞網</a></h3><a class="dom" href="https://news.subsidyking.tw/" target="_blank" rel="noopener">news.subsidyking.tw</a></div>
 <p class="intro">每日彙整中央與地方政府補助政策、補助成果與申請資訊，提供摘要並可 Email 訂閱。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web1.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="新聞媒體" data-href="https://web1.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web1.subsidyking.tw/" target="_blank" rel="noopener">新住民&amp;新移民全球新聞網</a></h3><a class="dom" href="https://web1.subsidyking.tw/" target="_blank" rel="noopener">web1.subsidyking.tw</a></div>
 <p class="intro">每日彙整中央部會、各縣市政府與中央社發布的新住民、新移民新聞與政府公告。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web2.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="新聞媒體" data-href="https://web2.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web2.subsidyking.tw/" target="_blank" rel="noopener">客家全球新聞網</a></h3><a class="dom" href="https://web2.subsidyking.tw/" target="_blank" rel="noopener">web2.subsidyking.tw</a></div>
 <p class="intro">每日彙整客委會、地方政府與媒體的客家新聞，涵蓋客庄、客語、節慶、產業與補助。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web3.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="新聞媒體" data-href="https://web3.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web3.subsidyking.tw/" target="_blank" rel="noopener">原住民全球新聞網</a></h3><a class="dom" href="https://web3.subsidyking.tw/" target="_blank" rel="noopener">web3.subsidyking.tw</a></div>
 <p class="intro">每日彙整臺灣十六族與全球原住民族新聞，涵蓋部落、語言復振、祭儀、權益與補助。</p>
 </article></div>
-<h3 class="cat">金流/股票 <small>4 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://moneyflow.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://moneyflow.tw/" target="_blank" rel="noopener">政府金流網</a></h3><a class="dom" href="https://moneyflow.tw/" target="_blank" rel="noopener">moneyflow.tw</a></div>
-<p class="intro">把政府預算、標案與補助資料翻成看得懂的商機，協助企業在招標公告前掌握方向。</p>
-</article>
-<article class="card l-red" data-light="red" data-href="https://stock.moneyflow.tw/">
+<h3 class="cat">金融與不動產 <small>4 站</small></h3>
+<div class="grid"><article class="card l-red" data-light="red" data-cat="金融與不動產" data-href="https://stock.moneyflow.tw/">
 <div class="ch"><span class="dot" title="異常" aria-label="狀態：異常"></span><h3><a href="https://stock.moneyflow.tw/" target="_blank" rel="noopener">台股資金脈動</a></h3><a class="dom" href="https://stock.moneyflow.tw/" target="_blank" rel="noopener">stock.moneyflow.tw</a></div>
 <p class="intro">以證交所、期交所與央行公開資料，整理台股法人籌碼、信用交易、期貨部位與匯率。</p>
 <p class="note n-red">⚠ 憑證未核發或不相符，瀏覽器會顯示不安全警告</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://a.moneyflow.tw/">
+<article class="card l-green" data-light="green" data-cat="金融與不動產" data-href="https://a.moneyflow.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://a.moneyflow.tw/" target="_blank" rel="noopener">全球資產觀察</a></h3><a class="dom" href="https://a.moneyflow.tw/" target="_blank" rel="noopener">a.moneyflow.tw</a></div>
 <p class="intro">同一份全球資產資料，以東方易經觀點與西方風險報酬、技術指標兩套語言解讀市場。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://real-estate.moneyflow.tw/">
+<article class="card l-green" data-light="green" data-cat="金融與不動產" data-href="https://real-estate.moneyflow.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://real-estate.moneyflow.tw/" target="_blank" rel="noopener">台灣不動產市場觀察</a></h3><a class="dom" href="https://real-estate.moneyflow.tw/" target="_blank" rel="noopener">real-estate.moneyflow.tw</a></div>
 <p class="intro">以官方開放資料追蹤實價登錄房價、移轉棟數、建照供給、房貸利率、租金與法拍。</p>
+</article>
+<article class="card l-yellow" data-light="yellow" data-cat="金融與不動產" data-href="https://web10.subsidyking.tw/">
+<div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://web10.subsidyking.tw/" target="_blank" rel="noopener">租屋觀測網</a></h3><a class="dom" href="https://web10.subsidyking.tw/" target="_blank" rel="noopener">web10.subsidyking.tw</a></div>
+<p class="intro">追蹤 591 與各公開租屋平台，觀測高雄市鳥松區每月 20,000 元以下透天厝，以及一樓辦公、樓上居住的住辦租件行情。</p>
+<p class="note n-yellow">⚠ 仁禾三行廣告不完整</p>
 </article></div>
-<h3 class="cat">教育/場地 <small>2 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://web21.subsidyking.tw/">
+<h3 class="cat">勞動與法規 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="勞動與法規" data-href="https://web27.subsidyking.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web27.subsidyking.tw/" target="_blank" rel="noopener">勞動法規網</a></h3><a class="dom" href="https://web27.subsidyking.tw/" target="_blank" rel="noopener">web27.subsidyking.tw</a></div>
+<p class="intro">白話整理勞基法、最低工資、加班費、特休、資遣費、勞退、勞保與勞資爭議，每天比對法規。</p>
+</article></div>
+<h3 class="cat">課程與場地 <small>2 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="課程與場地" data-href="https://web21.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web21.subsidyking.tw/" target="_blank" rel="noopener">台灣課程網</a></h3><a class="dom" href="https://web21.subsidyking.tw/" target="_blank" rel="noopener">web21.subsidyking.tw</a></div>
 <p class="intro">整理全國在職訓練、產業新尖兵、職前訓練等公開開課資料，可依縣市、主題與報名狀態查詢。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web5.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="課程與場地" data-href="https://web5.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web5.subsidyking.tw/" target="_blank" rel="noopener">台灣教室網</a></h3><a class="dom" href="https://web5.subsidyking.tw/" target="_blank" rel="noopener">web5.subsidyking.tw</a></div>
 <p class="intro">整理全台教室、會議室、講座研習與活動場地，可依縣市、人數、價格與設備篩選。</p>
 </article></div>
-<h3 class="cat">仁禾 <small>2 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://web18.subsidyking.tw/">
+<h3 class="cat">公司與保留站 <small>4 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="公司與保留站" data-href="https://web18.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web18.subsidyking.tw/" target="_blank" rel="noopener">仁禾資訊管理</a></h3><a class="dom" href="https://web18.subsidyking.tw/" target="_blank" rel="noopener">web18.subsidyking.tw</a></div>
 <p class="intro">仁禾資訊管理官網，提供政府補助計畫、政府標案、節能企劃與企業 AI 轉型顧問服務。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://web23.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="公司與保留站" data-href="https://web23.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web23.subsidyking.tw/" target="_blank" rel="noopener">仁瀚未來</a></h3><a class="dom" href="https://web23.subsidyking.tw/" target="_blank" rel="noopener">web23.subsidyking.tw</a></div>
 <p class="intro">仁瀚集團發展藍圖與情報儀表板，彙整補助、標案、政策法規、商機與風險案例。</p>
-</article></div>
-<h3 class="cat">其他 <small>3 站</small></h3>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://web27.subsidyking.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web27.subsidyking.tw/" target="_blank" rel="noopener">勞動法規網</a></h3><a class="dom" href="https://web27.subsidyking.tw/" target="_blank" rel="noopener">web27.subsidyking.tw</a></div>
-<p class="intro">白話整理勞基法、最低工資、加班費、特休、資遣費、勞退、勞保與勞資爭議，每天比對法規。</p>
 </article>
-<article class="card l-yellow" data-light="yellow" data-href="https://web22.subsidyking.tw/">
+<article class="card l-yellow" data-light="yellow" data-cat="公司與保留站" data-href="https://web22.subsidyking.tw/">
 <div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://web22.subsidyking.tw/" target="_blank" rel="noopener">web22 保留中</a></h3><a class="dom" href="https://web22.subsidyking.tw/" target="_blank" rel="noopener">web22.subsidyking.tw</a></div>
 <p class="intro">保留中的子網域佔位頁，目前尚未放置正式網站內容，供之後新網站使用。</p>
 <p class="note n-yellow">⚠ 保留中，尚無正式內容</p>
 </article>
-<article class="card l-yellow" data-light="yellow" data-href="https://web25.subsidyking.tw/">
+<article class="card l-yellow" data-light="yellow" data-cat="公司與保留站" data-href="https://web25.subsidyking.tw/">
 <div class="ch"><span class="dot" title="注意" aria-label="狀態：注意"></span><h3><a href="https://web25.subsidyking.tw/" target="_blank" rel="noopener">web25 保留中</a></h3><a class="dom" href="https://web25.subsidyking.tw/" target="_blank" rel="noopener">web25.subsidyking.tw</a></div>
 <p class="intro">保留中的子網域佔位頁，目前尚未放置正式網站內容，供之後新網站使用。</p>
 <p class="note n-yellow">⚠ 保留中，尚無正式內容</p>
 </article></div>
 </section>
 <section class="sec" id="lianzhi"><h2>聯智網站 <small>3 站</small></h2>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://web.2ndbrain.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web.2ndbrain.tw/" target="_blank" rel="noopener">聯智有限公司</a></h3><a class="dom" href="https://web.2ndbrain.tw/" target="_blank" rel="noopener">web.2ndbrain.tw</a></div>
-<p class="intro">聯智有限公司官網，介紹臺中勞務標案整合承攬、研究規劃顧問與培訓課程等服務。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://www.2ndbrain.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.2ndbrain.tw/" target="_blank" rel="noopener">第二大腦學院</a></h3><a class="dom" href="https://www.2ndbrain.tw/" target="_blank" rel="noopener">www.2ndbrain.tw</a></div>
-<p class="intro">協助企業主、企業二代與高階主管建立 AI 第二大腦，提供實作課程與一對一輔導。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://sites.google.com/view/2ndbrain-2027">
+<h3 class="cat">課程與場地 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="課程與場地" data-href="https://sites.google.com/view/2ndbrain-2027">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://sites.google.com/view/2ndbrain-2027" target="_blank" rel="noopener">第二大腦｜2027 課程總表</a></h3><a class="dom" href="https://sites.google.com/view/2ndbrain-2027" target="_blank" rel="noopener">sites.google.com/view/2ndbrain-2027</a></div>
 <p class="intro">第二大腦學院 2027 年百工百業 AI 工作流課程總表，列出各月份課程內容。</p>
 </article></div>
+<h3 class="cat">公司與保留站 <small>2 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="公司與保留站" data-href="https://web.2ndbrain.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web.2ndbrain.tw/" target="_blank" rel="noopener">聯智有限公司</a></h3><a class="dom" href="https://web.2ndbrain.tw/" target="_blank" rel="noopener">web.2ndbrain.tw</a></div>
+<p class="intro">聯智有限公司官網，介紹臺中勞務標案整合承攬、研究規劃顧問與培訓課程等服務。</p>
+</article>
+<article class="card l-green" data-light="green" data-cat="公司與保留站" data-href="https://www.2ndbrain.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.2ndbrain.tw/" target="_blank" rel="noopener">第二大腦學院</a></h3><a class="dom" href="https://www.2ndbrain.tw/" target="_blank" rel="noopener">www.2ndbrain.tw</a></div>
+<p class="intro">協助企業主、企業二代與高階主管建立 AI 第二大腦，提供實作課程與一對一輔導。</p>
+</article></div>
 </section>
-<section class="sec" id="muse"><h2>Muse 維護的網站 <small>16 站</small></h2>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/atomy-tianwei-renren/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/atomy-tianwei-renren/" target="_blank" rel="noopener">艾多美彰化田尾人人教育中心（A 版）</a></h3><a class="dom" href="https://tommyliu2009.github.io/atomy-tianwei-renren/" target="_blank" rel="noopener">tommyliu2009.github.io/atomy-tianwei-renren</a></div>
-<p class="intro">艾多美彰化田尾人人教育中心網站，介紹共學、中心自取與團隊互助交流空間。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/atomy-tianwei-center/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/atomy-tianwei-center/" target="_blank" rel="noopener">艾多美彰化田尾人人教育中心（M 版）</a></h3><a class="dom" href="https://tommyliu2009.github.io/atomy-tianwei-center/" target="_blank" rel="noopener">tommyliu2009.github.io/atomy-tianwei-center</a></div>
-<p class="intro">艾多美彰化田尾人人教育中心的地方教育與活動資訊站，分享課程、聚會與公益活動。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/moonjade/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/moonjade/" target="_blank" rel="noopener">月光如玉農場</a></h3><a class="dom" href="https://tommyliu2009.github.io/moonjade/" target="_blank" rel="noopener">tommyliu2009.github.io/moonjade</a></div>
-<p class="intro">高雄杉林的文學農場，結合余光中詩詞、書畫藝術與杉林四季農產。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/" target="_blank" rel="noopener">馬來西亞燕窩</a></h3><a class="dom" href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/" target="_blank" rel="noopener">tommyliu2009.github.io/malaysia-birdnest-miaoli</a></div>
-<p class="intro">馬來西亞燕窩苗栗門市，介紹手工乾挑金絲燕盞與每日鮮燉燕窩。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/musangking-miaoli/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/musangking-miaoli/" target="_blank" rel="noopener">馬來西亞貓山王榴槤</a></h3><a class="dom" href="https://tommyliu2009.github.io/musangking-miaoli/" target="_blank" rel="noopener">tommyliu2009.github.io/musangking-miaoli</a></div>
-<p class="intro">馬來西亞貓山王榴槤苗栗門市，介紹樹上完熟 D197 瞬凍鮮果、純果肉與冰淇淋。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://tommyliu2009.github.io/5050-micro-work/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/5050-micro-work/" target="_blank" rel="noopener">5050微工作</a></h3><a class="dom" href="https://tommyliu2009.github.io/5050-micro-work/" target="_blank" rel="noopener">tommyliu2009.github.io/5050-micro-work</a></div>
-<p class="intro">運用勞動部 5050 計畫，為中高齡與退休族媒合每週 10 至 16 小時的彈性微工作。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://web9.subsidyking.tw/">
+<section class="sec" id="muse"><h2>Muse 維護的網站 <small>12 站</small></h2>
+<h3 class="cat">補助資源 <small>2 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://web9.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web9.subsidyking.tw/" target="_blank" rel="noopener">小人提情報站</a></h3><a class="dom" href="https://web9.subsidyking.tw/" target="_blank" rel="noopener">web9.subsidyking.tw</a></div>
 <p class="intro">白話整理勞動力發展署小型企業人力提升計畫的申請資格、流程、應備文件與課程規劃。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://sites.google.com/view/course-catalog-tw">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://sites.google.com/view/course-catalog-tw" target="_blank" rel="noopener">婦女再就業｜課程總表</a></h3><a class="dom" href="https://sites.google.com/view/course-catalog-tw" target="_blank" rel="noopener">sites.google.com/view/course-catalog-tw</a></div>
-<p class="intro">婦女再就業計畫的跨領域實務課程總表，列出 AI 電商、美容、清潔等課程。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://sites.google.com/view/startup-loan-guide">
+<article class="card l-green" data-light="green" data-cat="補助資源" data-href="https://sites.google.com/view/startup-loan-guide">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://sites.google.com/view/startup-loan-guide" target="_blank" rel="noopener">創業貸款比較指南</a></h3><a class="dom" href="https://sites.google.com/view/startup-loan-guide" target="_blank" rel="noopener">sites.google.com/view/startup-loan-guide</a></div>
 <p class="intro">比較青年創業貸款與微型創業鳳凰貸款的條件、額度與申請方式。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://sites.google.com/view/taiwan-new-immigrants">
+</article></div>
+<h3 class="cat">新聞媒體 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="新聞媒體" data-href="https://newwoman.com.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://newwoman.com.tw/" target="_blank" rel="noopener">新女力傳媒</a></h3><a class="dom" href="https://newwoman.com.tw/" target="_blank" rel="noopener">newwoman.com.tw</a></div>
+<p class="intro">聚焦新住民女性的媒體網站，報導女性創業故事與相關活動資訊。</p>
+</article></div>
+<h3 class="cat">勞動與法規 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="勞動與法規" data-href="https://tommyliu2009.github.io/5050-micro-work/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/5050-micro-work/" target="_blank" rel="noopener">5050微工作</a></h3><a class="dom" href="https://tommyliu2009.github.io/5050-micro-work/" target="_blank" rel="noopener">tommyliu2009.github.io/5050-micro-work</a></div>
+<p class="intro">運用勞動部 5050 計畫，為中高齡與退休族媒合每週 10 至 16 小時的彈性微工作。</p>
+</article></div>
+<h3 class="cat">課程與場地 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="課程與場地" data-href="https://sites.google.com/view/course-catalog-tw">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://sites.google.com/view/course-catalog-tw" target="_blank" rel="noopener">婦女再就業｜課程總表</a></h3><a class="dom" href="https://sites.google.com/view/course-catalog-tw" target="_blank" rel="noopener">sites.google.com/view/course-catalog-tw</a></div>
+<p class="intro">婦女再就業計畫的跨領域實務課程總表，列出 AI 電商、美容、清潔等課程。</p>
+</article></div>
+<h3 class="cat">協會與公益 <small>3 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="協會與公益" data-href="https://sites.google.com/view/taiwan-new-immigrants">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://sites.google.com/view/taiwan-new-immigrants" target="_blank" rel="noopener">台灣新住民產業協會（Google Sites）</a></h3><a class="dom" href="https://sites.google.com/view/taiwan-new-immigrants" target="_blank" rel="noopener">sites.google.com/view/taiwan-new-immigrants</a></div>
 <p class="intro">台灣新住民產業協會官方網站，介紹協會宗旨、活動與新住民產業交流。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://www.immigrants.tw/">
+<article class="card l-green" data-light="green" data-cat="協會與公益" data-href="https://www.immigrants.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.immigrants.tw/" target="_blank" rel="noopener">台灣新住民產業協會</a></h3><a class="dom" href="https://www.immigrants.tw/" target="_blank" rel="noopener">www.immigrants.tw</a></div>
 <p class="intro">台灣新住民產業協會自訂網域官網，介紹協會、課程與計畫成果。</p>
 </article>
-<article class="card l-green" data-light="green" data-href="https://www.mltea.com.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.mltea.com.tw/" target="_blank" rel="noopener">貓裏紅茶</a></h3><a class="dom" href="https://www.mltea.com.tw/" target="_blank" rel="noopener">www.mltea.com.tw</a></div>
-<p class="intro">苗栗特色茶品貓裏紅茶的品牌電商官網，介紹茶品特色與在地茶區。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://www.newgoods.com.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.newgoods.com.tw/" target="_blank" rel="noopener">新住民好物網</a></h3><a class="dom" href="https://www.newgoods.com.tw/" target="_blank" rel="noopener">www.newgoods.com.tw</a></div>
-<p class="intro">新住民與在地小農特色商品購物平台，匯集農特產品、伴手禮與手工藝品。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://newwoman.com.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://newwoman.com.tw/" target="_blank" rel="noopener">新女力傳媒</a></h3><a class="dom" href="https://newwoman.com.tw/" target="_blank" rel="noopener">newwoman.com.tw</a></div>
-<p class="intro">聚焦新住民女性的媒體網站，報導女性創業故事與相關活動資訊。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://web28.subsidyking.tw/">
-<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web28.subsidyking.tw/" target="_blank" rel="noopener">百官圖</a></h3><a class="dom" href="https://web28.subsidyking.tw/" target="_blank" rel="noopener">web28.subsidyking.tw</a></div>
-<p class="intro">百官圖｜政府官員公開職務資訊與來源資料庫。</p>
-</article>
-<article class="card l-green" data-light="green" data-href="https://web29.subsidyking.tw/">
+<article class="card l-green" data-light="green" data-cat="協會與公益" data-href="https://web29.subsidyking.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://web29.subsidyking.tw/" target="_blank" rel="noopener">苗栗創業基地</a></h3><a class="dom" href="https://web29.subsidyking.tw/" target="_blank" rel="noopener">web29.subsidyking.tw</a></div>
 <p class="intro">新住民及二代創業基地-苗栗。</p>
 </article></div>
+<h3 class="cat">品牌與電商 <small>4 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="品牌與電商" data-href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/" target="_blank" rel="noopener">馬來西亞燕窩</a></h3><a class="dom" href="https://tommyliu2009.github.io/malaysia-birdnest-miaoli/" target="_blank" rel="noopener">tommyliu2009.github.io/malaysia-birdnest-miaoli</a></div>
+<p class="intro">馬來西亞燕窩苗栗門市，介紹手工乾挑金絲燕盞與每日鮮燉燕窩。</p>
+</article>
+<article class="card l-green" data-light="green" data-cat="品牌與電商" data-href="https://tommyliu2009.github.io/musangking-miaoli/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://tommyliu2009.github.io/musangking-miaoli/" target="_blank" rel="noopener">馬來西亞貓山王榴槤</a></h3><a class="dom" href="https://tommyliu2009.github.io/musangking-miaoli/" target="_blank" rel="noopener">tommyliu2009.github.io/musangking-miaoli</a></div>
+<p class="intro">馬來西亞貓山王榴槤苗栗門市，介紹樹上完熟 D197 瞬凍鮮果、純果肉與冰淇淋。</p>
+</article>
+<article class="card l-green" data-light="green" data-cat="品牌與電商" data-href="https://www.mltea.com.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.mltea.com.tw/" target="_blank" rel="noopener">貓裏紅茶</a></h3><a class="dom" href="https://www.mltea.com.tw/" target="_blank" rel="noopener">www.mltea.com.tw</a></div>
+<p class="intro">苗栗特色茶品貓裏紅茶的品牌電商官網，介紹茶品特色與在地茶區。</p>
+</article>
+<article class="card l-green" data-light="green" data-cat="品牌與電商" data-href="https://www.newgoods.com.tw/">
+<div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://www.newgoods.com.tw/" target="_blank" rel="noopener">新住民好物網</a></h3><a class="dom" href="https://www.newgoods.com.tw/" target="_blank" rel="noopener">www.newgoods.com.tw</a></div>
+<p class="intro">新住民與在地小農特色商品購物平台，匯集農特產品、伴手禮與手工藝品。</p>
+</article></div>
 </section>
 <section class="sec" id="monitor"><h2>只監看的網站 <small>1 站</small></h2>
-<div class="grid"><article class="card l-green" data-light="green" data-href="https://1yun.com.tw/">
+<h3 class="cat">品牌與電商 <small>1 站</small></h3>
+<div class="grid"><article class="card l-green" data-light="green" data-cat="品牌與電商" data-href="https://1yun.com.tw/">
 <div class="ch"><span class="dot" title="正常" aria-label="狀態：正常"></span><h3><a href="https://1yun.com.tw/" target="_blank" rel="noopener">雲端共創・嘉惠頭家</a></h3><a class="dom" href="https://1yun.com.tw/" target="_blank" rel="noopener">1yun.com.tw</a></div>
 <p class="intro">雲嘉微型企業雲端商城的統一入口網站，介紹頭家故事與各店家入口。</p>
 </article></div>
 </section>
 
 </main>
+<script>
+(function(){
+  var bar=document.querySelector('.filters'); if(!bar) return;
+  function apply(cat){
+    bar.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed', b.dataset.filter===cat ? 'true' : 'false');});
+    document.querySelectorAll('.card').forEach(function(c){c.hidden = !(cat==='*' || c.dataset.cat===cat);});
+    document.querySelectorAll('.grid').forEach(function(g){
+      var any=[].some.call(g.querySelectorAll('.card'), function(c){return !c.hidden;});
+      g.hidden=!any;
+      var h=g.previousElementSibling;
+      if(h && h.classList.contains('cat')) h.hidden=!any;
+    });
+    document.querySelectorAll('.sec').forEach(function(sec){
+      sec.hidden=![].some.call(sec.querySelectorAll('.card'), function(c){return !c.hidden;});
+    });
+  }
+  bar.addEventListener('click', function(e){var b=e.target.closest('button'); if(b) apply(b.dataset.filter);});
+})();
+</script>
 <footer><div class="wrap">
 <div>維護：仁禾資訊管理</div>
 <div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>

@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27 07:09",
+ "generated": "2026-12-27 15:05",
  "counts": {
-  "green": 41,
-  "yellow": 4,
+  "green": 37,
+  "yellow": 6,
   "red": 1
  },
  "sites": [
@@ -271,7 +271,7 @@
    "http": 200,
    "cert_expires": "2027-03-24",
    "https_ok": true,
-   "updated": "2026-12-26 07:58",
+   "updated": "2026-12-27 07:52",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []
@@ -353,40 +353,18 @@
    "notes": []
   },
   {
-   "name": "艾多美彰化田尾人人教育中心（A 版）",
-   "url": "https://tommyliu2009.github.io/atomy-tianwei-renren/",
-   "section": "muse",
+   "name": "租屋觀測網",
+   "url": "https://web10.subsidyking.tw/",
+   "section": "grok",
    "http": 200,
-   "cert_expires": "2027-02-27",
+   "cert_expires": "2027-03-22",
    "https_ok": true,
-   "updated": null,
-   "updated_label": null,
-   "light": "green",
-   "notes": []
-  },
-  {
-   "name": "艾多美彰化田尾人人教育中心（M 版）",
-   "url": "https://tommyliu2009.github.io/atomy-tianwei-center/",
-   "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-02-27",
-   "https_ok": true,
-   "updated": null,
-   "updated_label": null,
-   "light": "green",
-   "notes": []
-  },
-  {
-   "name": "月光如玉農場",
-   "url": "https://tommyliu2009.github.io/moonjade/",
-   "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-02-27",
-   "https_ok": true,
-   "updated": null,
-   "updated_label": null,
-   "light": "green",
-   "notes": []
+   "updated": "2026-12-22 14:42",
+   "updated_label": "最後更新",
+   "light": "yellow",
+   "notes": [
+    "仁禾三行廣告不完整"
+   ]
   },
   {
    "name": "馬來西亞燕窩",
@@ -535,14 +513,17 @@
   {
    "name": "百官圖",
    "url": "https://web28.subsidyking.tw/",
-   "section": "muse",
+   "section": "grok",
    "http": 200,
    "cert_expires": "2027-03-25",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "yellow",
+   "notes": [
+    "缺少 GA G-7374EDFKBH",
+    "仁禾三行廣告不完整"
+   ]
   },
   {
    "name": "苗栗創業基地",

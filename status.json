@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27 15:05",
+ "generated": "2026-12-27 15:13",
  "counts": {
-  "green": 37,
-  "yellow": 6,
+  "green": 51,
+  "yellow": 12,
   "red": 1
  },
  "sites": [
@@ -517,13 +517,10 @@
    "http": 200,
    "cert_expires": "2027-03-25",
    "https_ok": true,
-   "updated": null,
-   "updated_label": null,
-   "light": "yellow",
-   "notes": [
-    "缺少 GA G-7374EDFKBH",
-    "仁禾三行廣告不完整"
-   ]
+   "updated": "2026-12-27",
+   "updated_label": "更新日期",
+   "light": "green",
+   "notes": []
   },
   {
    "name": "苗栗創業基地",
@@ -543,6 +540,260 @@
    "section": "monitor",
    "http": 200,
    "cert_expires": "2027-01-18",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "FB 粉專｜新住民好物網",
+   "url": "https://www.facebook.com/profile.php?id=979571148572620",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜台灣新住民水產協會",
+   "url": "https://www.facebook.com/profile.php?id=630933743429154",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜貓裏聯合茶園",
+   "url": "https://www.facebook.com/profile.php?id=513581538499574",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜社團法人雲林縣農遊協會",
+   "url": "https://www.facebook.com/profile.php?id=618426938011707",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜小人提情報站",
+   "url": "https://www.facebook.com/profile.php?id=1449126871623153",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜新住民及二代創業基地-苗栗",
+   "url": "https://www.facebook.com/profile.php?id=61597555120386",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "FB 粉專｜補助白話文",
+   "url": "https://www.facebook.com/buzhubaihua",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-04",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "yellow",
+   "notes": [
+    "憑證 8 天後到期"
+   ]
+  },
+  {
+   "name": "好物網店中店｜台灣新住民產業協會",
+   "url": "https://www.newgoods.com.tw/@IMMIGRANTS",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜浪漫草原",
+   "url": "https://www.newgoods.com.tw/@LANGMAN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜馬來西亞燕窩",
+   "url": "https://www.newgoods.com.tw/@BIRDNEST",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜豫章油甘休閒農場",
+   "url": "https://www.newgoods.com.tw/@YUJHANGYOUGAN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜果滋軒",
+   "url": "https://www.newgoods.com.tw/@JUJUJUICE",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜馬來西亞貓山王榴槤",
+   "url": "https://www.newgoods.com.tw/@DURIAN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜台灣獼猴咖啡",
+   "url": "https://www.newgoods.com.tw/@HUIXINYUAN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜憶之味",
+   "url": "https://www.newgoods.com.tw/@YIJRWEI",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜樸院",
+   "url": "https://www.newgoods.com.tw/@POEM168",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜寶市吉",
+   "url": "https://www.newgoods.com.tw/@130CAMP",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜八甲德春農園",
+   "url": "https://www.newgoods.com.tw/@BAJIADECHUN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜海男子紀家水產",
+   "url": "https://www.newgoods.com.tw/@JIHONGJING",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
+   "updated": null,
+   "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "好物網店中店｜湘愛林食品調理",
+   "url": "https://www.newgoods.com.tw/@XANAILIN",
+   "section": "muse",
+   "http": 200,
+   "cert_expires": "2027-01-19",
    "https_ok": true,
    "updated": null,
    "updated_label": null,

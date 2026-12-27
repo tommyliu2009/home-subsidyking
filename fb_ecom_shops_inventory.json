@@ -1,0 +1,192 @@
+{
+  "generated_at": "2026-12-27 Asia/Taipei",
+  "sources": [
+    "https://www.newgoods.com.tw/",
+    "https://www.newgoods.com.tw/stores",
+    "/workspace/home-portal/sites.json",
+    "Gmail: 網站巡檢報告 2026-12-27（第2輪）",
+    "Gmail: Gemini Task每日報告 53檢查點內容核實日報（2026/12/27）",
+    "Gmail: 【補助白話文】開站上架：粉專設定",
+    "Drive: 粉專AI客服-策略與SOP-v1.1.md",
+    "https://web9.subsidyking.tw/ JSON-LD sameAs"
+  ],
+  "facebook_pages": [
+    {
+      "name": "新住民好物網",
+      "url": "https://www.facebook.com/profile.php?id=979571148572620",
+      "resolved_title": "新住民好物網",
+      "http": 200,
+      "note": "Gemini 日報列 id 979571148572620；好物網頁尾連結為 https://www.facebook.com/61586783062712，profile.php 會轉到該頁"
+    },
+    {
+      "name": "台灣新住民水產協會",
+      "url": "https://www.facebook.com/profile.php?id=630933743429154",
+      "resolved_title": "台灣新住民水產協會",
+      "http": 200
+    },
+    {
+      "name": "貓裏聯合茶園",
+      "url": "https://www.facebook.com/profile.php?id=513581538499574",
+      "resolved_title": "貓裏聯合茶園 | Miaoli",
+      "http": 200
+    },
+    {
+      "name": "社團法人雲林縣農遊協會",
+      "url": "https://www.facebook.com/profile.php?id=618426938011707",
+      "resolved_title": "社團法人雲林縣農遊協會",
+      "http": 200
+    },
+    {
+      "name": "小人提情報站",
+      "url": "https://www.facebook.com/profile.php?id=1449126871623153",
+      "resolved_title": "小人提情報站",
+      "http": 200,
+      "note": "web9 JSON-LD sameAs https://www.facebook.com/1449126871623153"
+    },
+    {
+      "name": "新住民及二代創業基地-苗栗",
+      "url": "https://www.facebook.com/profile.php?id=61597555120386",
+      "resolved_title": "新住民及二代創業基地-苗栗",
+      "http": 200,
+      "note": "Muse 報告稱為第 9 粉專"
+    },
+    {
+      "name": "補助白話文",
+      "url": "https://www.facebook.com/buzhubaihua",
+      "resolved_title": "登入 Facebook",
+      "http": 200,
+      "note": "2026-12-12 開站信指定用戶名稱 buzhubaihua；公開抓取落到登入頁，未能讀到粉專名稱"
+    }
+  ],
+  "facebook_pages_without_verified_url": [
+    {
+      "name": "補助王情報站",
+      "reason": "Muse 報告列為營運中粉專，但信件與工作區紀錄沒有公開網址"
+    },
+    {
+      "name": "新女力傳媒粉專",
+      "reason": "Muse 報告提到新女力傳媒粉專同步，但沒有粉專公開網址；newwoman.com.tw 只連到一篇社團貼文，不是粉專首頁"
+    }
+  ],
+  "ecommerce": [
+    {
+      "name": "新住民好物網",
+      "url": "https://www.newgoods.com.tw/",
+      "already_in_overview": true,
+      "category": "品牌與電商",
+      "section": "muse"
+    },
+    {
+      "name": "貓裏紅茶",
+      "url": "https://www.mltea.com.tw/",
+      "already_in_overview": true,
+      "category": "品牌與電商",
+      "section": "muse"
+    },
+    {
+      "name": "雲端共創・嘉惠頭家",
+      "url": "https://1yun.com.tw/",
+      "already_in_overview": true,
+      "category": "品牌與電商",
+      "section": "monitor",
+      "note": "協會店家介紹稱新住民好物網與雲端共創・嘉惠頭家為兩大共同電商"
+    },
+    {
+      "name": "馬來西亞燕窩",
+      "url": "https://tommyliu2009.github.io/malaysia-birdnest-miaoli/",
+      "already_in_overview": true,
+      "category": "品牌與電商",
+      "section": "muse"
+    },
+    {
+      "name": "馬來西亞貓山王榴槤",
+      "url": "https://tommyliu2009.github.io/musangking-miaoli/",
+      "already_in_overview": true,
+      "category": "品牌與電商",
+      "section": "muse"
+    }
+  ],
+  "ecommerce_not_found": [
+    "Gmail 搜尋蝦皮、賣貨便沒有找到使用者自己的賣場網址"
+  ],
+  "newgoods_shops": [
+    {
+      "name": "台灣新住民產業協會",
+      "url": "https://www.newgoods.com.tw/@IMMIGRANTS",
+      "http": 200,
+      "intro": "全國立案協會的店家頁，串聯新住民與新二代創業品牌與在地好物。"
+    },
+    {
+      "name": "浪漫草原",
+      "url": "https://www.newgoods.com.tw/@LANGMAN",
+      "http": 200,
+      "intro": "新疆遊牧風味孜然烤肉冷凍料理包，有牛肉、羊肉、雞肉口味。"
+    },
+    {
+      "name": "馬來西亞燕窩",
+      "url": "https://www.newgoods.com.tw/@BIRDNEST",
+      "http": 200,
+      "intro": "新住民好物網店中店。頁面有聯絡資料，了解店家介紹目前空白。"
+    },
+    {
+      "name": "豫章油甘休閒農場",
+      "url": "https://www.newgoods.com.tw/@YUJHANGYOUGAN",
+      "http": 200,
+      "intro": "苗栗公館油甘果休閒農場，販售油甘果乾、果粉、酵素等產品。"
+    },
+    {
+      "name": "果滋軒",
+      "url": "https://www.newgoods.com.tw/@JUJUJUICE",
+      "http": 200,
+      "intro": "鳳姐手作坊，傳承母親手藝製作家鄉味甜酒釀。"
+    },
+    {
+      "name": "馬來西亞貓山王榴槤",
+      "url": "https://www.newgoods.com.tw/@DURIAN",
+      "http": 200,
+      "intro": "新住民好物網店中店。頁面有聯絡資料，了解店家介紹目前空白。"
+    },
+    {
+      "name": "台灣獼猴咖啡",
+      "url": "https://www.newgoods.com.tw/@HUIXINYUAN",
+      "http": 200,
+      "intro": "雲林古坑石橋山莊的獼猴咖啡，提供濾掛式咖啡線上訂購。"
+    },
+    {
+      "name": "憶之味",
+      "url": "https://www.newgoods.com.tw/@YIJRWEI",
+      "http": 200,
+      "intro": "推廣桂林油茶的桂妃油茶品牌，強調原味健康料理。"
+    },
+    {
+      "name": "樸院",
+      "url": "https://www.newgoods.com.tw/@POEM168",
+      "http": 200,
+      "intro": "湖南姑娘以台灣溫體黑豬肉、龍眼木與檜木屑煙燻的湖南臘肉。"
+    },
+    {
+      "name": "寶市吉",
+      "url": "https://www.newgoods.com.tw/@130CAMP",
+      "http": 200,
+      "intro": "苗栗銅鑼依杉林秘境的好物與微旅行、場地租借。"
+    },
+    {
+      "name": "八甲德春農園",
+      "url": "https://www.newgoods.com.tw/@BAJIADECHUN",
+      "http": 200,
+      "intro": "苗栗八甲德春農園，以寶島甘露水梨、蜜柑與果乾等農產品為主。"
+    },
+    {
+      "name": "海男子紀家水產",
+      "url": "https://www.newgoods.com.tw/@JIHONGJING",
+      "http": 200,
+      "intro": "雲林口湖水產，從養殖到包裝，主力為烏魚子、白蝦與蛤蜊。"
+    },
+    {
+      "name": "湘愛林食品調理",
+      "url": "https://www.newgoods.com.tw/@XANAILIN",
+      "http": 200,
+      "intro": "桂林家鄉風味滷味與熟食，如椒麻排骨、滷腿庫。"
+    }
+  ]
+}

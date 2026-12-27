@@ -17,7 +17,7 @@ TODAY = NOW.date()
 UA = 'Mozilla/5.0 (compatible; RenheHomePortal/1.0; +https://home.subsidyking.tw/)'
 HOST = 'home.subsidyking.tw'
 BASE = 'https://' + HOST + '/'
-CATS = ['補助資源', '政策與政府情報', '政府標案', '新聞媒體', '金融與不動產', '勞動與法規', '課程與場地', '協會與公益', '品牌與電商', '公司與保留站', '其他']  # 2026-12-27 分類細分
+CATS = ['補助資源', '政策與政府情報', '政府標案', '新聞媒體', '金融與不動產', '勞動與法規', '課程與場地', '協會與公益', '品牌與電商', '好物網店中店', '社群粉專', '公司與保留站', '其他']  # 2026-12-27 分類細分
 SEC_LABEL = {'grok': 'Grok Bot 維護', 'lianzhi': '聯智網站', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
 WHO_LABEL = {'grok': 'Grok Bot 維護', 'muse': 'Muse 維護', 'monitor': '只監看'}
 SECTIONS = ['grok', 'lianzhi', 'muse', 'monitor', 'other']
@@ -151,7 +151,10 @@ def check(s):
     elif code >= 500:
         red.append(f'HTTP {code} 伺服器錯誤')
     elif code >= 400:
-        red.append(f'HTTP {code}')
+        if s.get('kind') == 'facebook' and code in (400, 403):
+            yellow.append(f'HTTP {code}（Facebook 登入牆或限制存取，仍列入可及性巡檢）')
+        else:
+            red.append(f'HTTP {code}')
     elif code != 200:
         yellow.append(f'HTTP {code}')
     if not https_ok:
@@ -214,7 +217,10 @@ def card(s):
     L = r['light']
     host = urlparse(s['url']).hostname
     path = urlparse(s['url']).path.rstrip('/')
-    show_host = host + (path if 'github.io' in host or 'sites.google.com' in host else '')
+    show_host = host + (path if ('github.io' in host or 'sites.google.com' in host or 'facebook.com' in host or 'newgoods.com.tw' in host) else '')
+    q = urlparse(s['url']).query
+    if q and 'facebook.com' in host:
+        show_host += '?' + q
     notes = ''
     if L != 'green' and r['notes']:
         notes = '\n<p class="note n-' + L + '">⚠ ' + esc('；'.join(r['notes'])) + '</p>'

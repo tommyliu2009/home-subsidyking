@@ -53,6 +53,26 @@
 - [新住民好物網](https://www.newgoods.com.tw/)：新住民與在地小農特色商品購物平台，匯集農特產品、伴手禮與手工藝品。
 - [新女力傳媒](https://newwoman.com.tw/)：聚焦新住民女性的媒體網站，報導女性創業故事與相關活動資訊。
 - [苗栗創業基地](https://web29.subsidyking.tw/)：新住民及二代創業基地-苗栗。
+- [FB 粉專｜新住民好物網](https://www.facebook.com/profile.php?id=979571148572620)：Facebook 粉專。Gemini 日報列 id 979571148572620；好物網頁尾連結為 https://www.facebook.com/61586783062712，profile.php 會轉到該頁
+- [FB 粉專｜台灣新住民水產協會](https://www.facebook.com/profile.php?id=630933743429154)：Facebook 粉專。由社群營運巡檢，只檢查能否開啟，不套用仁禾廣告與 GA4 規則。
+- [FB 粉專｜貓裏聯合茶園](https://www.facebook.com/profile.php?id=513581538499574)：Facebook 粉專。由社群營運巡檢，只檢查能否開啟，不套用仁禾廣告與 GA4 規則。
+- [FB 粉專｜社團法人雲林縣農遊協會](https://www.facebook.com/profile.php?id=618426938011707)：Facebook 粉專。由社群營運巡檢，只檢查能否開啟，不套用仁禾廣告與 GA4 規則。
+- [FB 粉專｜小人提情報站](https://www.facebook.com/profile.php?id=1449126871623153)：Facebook 粉專。web9 JSON-LD sameAs https://www.facebook.com/1449126871623153
+- [FB 粉專｜新住民及二代創業基地-苗栗](https://www.facebook.com/profile.php?id=61597555120386)：Facebook 粉專。Muse 報告稱為第 9 粉專
+- [FB 粉專｜補助白話文](https://www.facebook.com/buzhubaihua)：Facebook 粉專。2026-12-12 開站信指定用戶名稱 buzhubaihua；公開抓取落到登入頁，未能讀到粉專名稱
+- [好物網店中店｜台灣新住民產業協會](https://www.newgoods.com.tw/@IMMIGRANTS)：全國立案協會的店家頁，串聯新住民與新二代創業品牌與在地好物。
+- [好物網店中店｜浪漫草原](https://www.newgoods.com.tw/@LANGMAN)：新疆遊牧風味孜然烤肉冷凍料理包，有牛肉、羊肉、雞肉口味。
+- [好物網店中店｜馬來西亞燕窩](https://www.newgoods.com.tw/@BIRDNEST)：新住民好物網店中店。頁面有聯絡資料，了解店家介紹目前空白。
+- [好物網店中店｜豫章油甘休閒農場](https://www.newgoods.com.tw/@YUJHANGYOUGAN)：苗栗公館油甘果休閒農場，販售油甘果乾、果粉、酵素等產品。
+- [好物網店中店｜果滋軒](https://www.newgoods.com.tw/@JUJUJUICE)：鳳姐手作坊，傳承母親手藝製作家鄉味甜酒釀。
+- [好物網店中店｜馬來西亞貓山王榴槤](https://www.newgoods.com.tw/@DURIAN)：新住民好物網店中店。頁面有聯絡資料，了解店家介紹目前空白。
+- [好物網店中店｜台灣獼猴咖啡](https://www.newgoods.com.tw/@HUIXINYUAN)：雲林古坑石橋山莊的獼猴咖啡，提供濾掛式咖啡線上訂購。
+- [好物網店中店｜憶之味](https://www.newgoods.com.tw/@YIJRWEI)：推廣桂林油茶的桂妃油茶品牌，強調原味健康料理。
+- [好物網店中店｜樸院](https://www.newgoods.com.tw/@POEM168)：湖南姑娘以台灣溫體黑豬肉、龍眼木與檜木屑煙燻的湖南臘肉。
+- [好物網店中店｜寶市吉](https://www.newgoods.com.tw/@130CAMP)：苗栗銅鑼依杉林秘境的好物與微旅行、場地租借。
+- [好物網店中店｜八甲德春農園](https://www.newgoods.com.tw/@BAJIADECHUN)：苗栗八甲德春農園，以寶島甘露水梨、蜜柑與果乾等農產品為主。
+- [好物網店中店｜海男子紀家水產](https://www.newgoods.com.tw/@JIHONGJING)：雲林口湖水產，從養殖到包裝，主力為烏魚子、白蝦與蛤蜊。
+- [好物網店中店｜湘愛林食品調理](https://www.newgoods.com.tw/@XANAILIN)：桂林家鄉風味滷味與熟食，如椒麻排骨、滷腿庫。
 
 ## 只監看
 

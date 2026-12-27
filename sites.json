@@ -388,6 +388,18 @@
       "maintainer": "grok"
     },
     {
+      "name": "智機補助王",
+      "url": "https://web31.subsidyking.tw/",
+      "repo": "zhiji-subsidy",
+      "intro": "智機補助王｜AI・無人機・機器人政府補助與標案網：集中整理 AI 人工智慧、無人機、機器人相關的政府補助與政府標案，可依主題、類型、狀態與關鍵字篩選，附官方公告連結。",
+      "category": "補助資源",
+      "section": "grok",
+      "daily": false,
+      "expect_ga": "G-7374EDFKBH",
+      "check_ad": true,
+      "maintainer": "grok"
+    },
+    {
       "name": "馬來西亞燕窩",
       "url": "https://tommyliu2009.github.io/malaysia-birdnest-miaoli/",
       "repo": "malaysia-birdnest-miaoli",

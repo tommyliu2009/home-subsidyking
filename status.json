@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27 15:13",
+ "generated": "2026-12-28 01:27",
  "counts": {
-  "green": 51,
-  "yellow": 12,
+  "green": 53,
+  "yellow": 11,
   "red": 1
  },
  "sites": [
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-27 04:03",
+   "updated": "2026-12-28 01:01",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-27 04:03",
+   "updated": "2026-12-28 01:01",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -37,7 +37,7 @@
    "http": 200,
    "cert_expires": "2027-03-17",
    "https_ok": true,
-   "updated": "2026-12-27",
+   "updated": "2026-12-28",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -101,7 +101,7 @@
    "updated_label": "最後核對日",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-16（11 天未更新）"
+    "資料停在 2026-12-16（12 天未更新）"
    ]
   },
   {
@@ -115,7 +115,7 @@
    "updated_label": "資料更新",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-23（4 天未更新）"
+    "資料停在 2026-12-23（5 天未更新）"
    ]
   },
   {
@@ -361,10 +361,20 @@
    "https_ok": true,
    "updated": "2026-12-22 14:42",
    "updated_label": "最後更新",
-   "light": "yellow",
-   "notes": [
-    "仁禾三行廣告不完整"
-   ]
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "智機補助王",
+   "url": "https://web31.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-28",
+   "https_ok": true,
+   "updated": "2026-12-28 01:01",
+   "updated_label": "資料更新",
+   "light": "green",
+   "notes": []
   },
   {
    "name": "馬來西亞燕窩",
@@ -557,7 +567,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -571,7 +581,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -585,7 +595,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -599,7 +609,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -613,7 +623,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -627,7 +637,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {
@@ -641,7 +651,7 @@
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 8 天後到期"
+    "憑證 7 天後到期"
    ]
   },
   {

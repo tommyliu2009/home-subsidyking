@@ -267,6 +267,13 @@ header.top h1{margin:0;font-size:1.2rem;line-height:1.3}
 .filters button:hover{border-color:var(--amber)}
 .filters button[aria-pressed="true"]{background:var(--terra);border-color:var(--terra);color:#fff}
 .filters button:focus-visible{outline:2px solid var(--terra)}
+.stats .lightbtn{font:inherit;color:inherit;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:0 7px 0 5px;margin:0;cursor:pointer;line-height:1.5;display:inline-flex;align-items:center;transition:background .15s,box-shadow .15s}
+.stats .lightbtn:hover{background:rgba(255,255,255,.32)}
+.stats .lightbtn[aria-pressed="true"]{background:#fff;color:var(--deep);border-color:#fff;box-shadow:0 0 0 2px rgba(122,52,24,.55);font-weight:bold}
+.stats .lightbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.lhint{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 0;padding:6px 10px;border-radius:8px;background:#fff3df;border:1px solid var(--line);color:var(--deep);font-size:.82rem}
+.lhint[hidden]{display:none}
+.lhint button{font:inherit;font-size:.78rem;cursor:pointer;border:1px solid var(--terra);background:var(--terra);color:#fff;border-radius:999px;padding:2px 10px}
 .card[hidden],.grid[hidden],.cat[hidden],.sec[hidden]{display:none}
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .card{position:relative;cursor:pointer;background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:8px;padding:7px 9px}
@@ -308,17 +315,27 @@ page = f'''<!doctype html>
 <style>{CSS}</style>
 </head>
 <body>
-<header class="top" data-stamp="{stamp}"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 {short}</span><span title="正常"><span class="dot green"></span>{counts['green']}</span><span title="注意"><span class="dot yellow"></span>{counts['yellow']}</span><span title="異常"><span class="dot red"></span>{counts['red']}</span></span></div></header>
+<header class="top" data-stamp="{stamp}"><div class="wrap hrow"><h1>網站總覽</h1><span class="stats"><span>更新 {short}</span><button type="button" class="lightbtn" data-light="green" aria-pressed="false" title="點擊只看正常站" aria-label="正常 {counts['green']} 站，點擊只看正常站"><span class="dot green"></span>{counts['green']}</button><button type="button" class="lightbtn" data-light="yellow" aria-pressed="false" title="點擊只看注意站" aria-label="注意 {counts['yellow']} 站，點擊只看注意站"><span class="dot yellow"></span>{counts['yellow']}</button><button type="button" class="lightbtn" data-light="red" aria-pressed="false" title="點擊只看異常站" aria-label="異常 {counts['red']} 站，點擊只看異常站"><span class="dot red"></span>{counts['red']}</button></span></div></header>
 <main class="wrap">
 <nav class="filters" aria-label="依分類篩選網站"><button type="button" data-filter="*" aria-pressed="true">全部 <small>{len(sites)}</small></button>{''.join(f'<button type="button" data-filter="{esc(c)}" aria-pressed="false">{esc(c)} <small>{sum(1 for s in sites if s["category"] == c)}</small></button>' for c in CATS if any(s['category'] == c for s in sites))}</nav>
+<p class="lhint" id="lhint" role="status" aria-live="polite" hidden><span class="lhint-txt"></span><button type="button" class="lhint-clear">顯示全部</button></p>
 {body}
 </main>
 <script>
 (function(){{
   var bar=document.querySelector('.filters'); if(!bar) return;
-  function apply(cat){{
+  var lights=[].slice.call(document.querySelectorAll('.stats .lightbtn'));
+  var hint=document.getElementById('lhint');
+  var cat='*', light='';
+  var LTXT={{green:'正常',yellow:'注意',red:'異常'}};
+  function apply(){{
     bar.querySelectorAll('button').forEach(function(b){{b.setAttribute('aria-pressed', b.dataset.filter===cat ? 'true' : 'false');}});
-    document.querySelectorAll('.card').forEach(function(c){{c.hidden = !(cat==='*' || c.dataset.cat===cat);}});
+    lights.forEach(function(b){{b.setAttribute('aria-pressed', b.dataset.light===light ? 'true' : 'false');}});
+    var n=0;
+    document.querySelectorAll('.card').forEach(function(c){{
+      var ok=(cat==='*' || c.dataset.cat===cat) && (!light || c.dataset.light===light);
+      c.hidden=!ok; if(ok) n++;
+    }});
     document.querySelectorAll('.grid').forEach(function(g){{
       var any=[].some.call(g.querySelectorAll('.card'), function(c){{return !c.hidden;}});
       g.hidden=!any;
@@ -328,8 +345,30 @@ page = f'''<!doctype html>
     document.querySelectorAll('.sec').forEach(function(sec){{
       sec.hidden=![].some.call(sec.querySelectorAll('.card'), function(c){{return !c.hidden;}});
     }});
+    if(hint){{
+      hint.hidden=!light;
+      if(light){{
+        var catName=cat==='*' ? '' : '（分類：'+cat+'）';
+        hint.querySelector('.lhint-txt').textContent='目前只顯示「'+LTXT[light]+'」燈號的站點'+catName+'，共 '+n+' 站。再點一次同一燈號，或按「顯示全部」可恢復。';
+      }}
+    }}
   }}
-  bar.addEventListener('click', function(e){{var b=e.target.closest('button'); if(b) apply(b.dataset.filter);}});
+  function showAll(){{cat='*'; light=''; apply();}}
+  bar.addEventListener('click', function(e){{
+    var b=e.target.closest('button'); if(!b) return;
+    cat=b.dataset.filter;
+    if(cat==='*') light='';
+    apply();
+  }});
+  lights.forEach(function(b){{
+    b.addEventListener('click', function(){{
+      var L=b.dataset.light;
+      if(light===L){{ light=''; }}
+      else {{ light=L; cat='*'; }}
+      apply();
+    }});
+  }});
+  if(hint) hint.querySelector('.lhint-clear').addEventListener('click', showAll);
 }})();
 </script>
 <footer><div class="wrap">

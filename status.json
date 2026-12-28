@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 07:05",
+ "generated": "2026-12-28 10:32",
  "counts": {
   "green": 54,
   "yellow": 11,
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28 04:01",
+   "updated": "2026-12-28 10:29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-28 04:01",
+   "updated": "2026-12-28 10:18",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -283,7 +283,7 @@
    "http": 200,
    "cert_expires": "2027-03-24",
    "https_ok": true,
-   "updated": "2026-12-27 07:52",
+   "updated": "2026-12-28 07:59",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []

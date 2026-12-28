@@ -363,7 +363,7 @@ page = f'''<!doctype html>
   lights.forEach(function(b){{
     b.addEventListener('click', function(){{
       var L=b.dataset.light;
-      if(light===L){{ light=''; }}
+      if(light===L){{ light=''; cat='*'; }}
       else {{ light=L; cat='*'; }}
       apply();
     }});

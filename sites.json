@@ -231,11 +231,11 @@
       "repo": "tw-fund-flow",
       "intro": "以證交所、期交所與央行公開資料，整理台股法人籌碼、信用交易、期貨部位與匯率。",
       "category": "金融與不動產",
-      "section": "grok",
+      "section": "claude",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
       "check_ad": false,
-      "maintainer": "grok"
+      "maintainer": "claude"
     },
     {
       "name": "全球資產觀察",
@@ -243,11 +243,11 @@
       "repo": "global-asset-watch",
       "intro": "同一份全球資產資料，以東方易經觀點與西方風險報酬、技術指標兩套語言解讀市場。",
       "category": "金融與不動產",
-      "section": "grok",
+      "section": "claude",
       "daily": false,
       "expect_ga": "G-7374EDFKBH",
       "check_ad": false,
-      "maintainer": "grok"
+      "maintainer": "claude"
     },
     {
       "name": "台灣不動產市場觀察",
@@ -255,11 +255,11 @@
       "repo": "tw-real-estate",
       "intro": "以官方開放資料追蹤實價登錄房價、移轉棟數、建照供給、房貸利率、租金與法拍。",
       "category": "金融與不動產",
-      "section": "grok",
+      "section": "claude",
       "daily": true,
       "expect_ga": "G-7374EDFKBH",
       "check_ad": false,
-      "maintainer": "grok"
+      "maintainer": "claude"
     },
     {
       "name": "台灣課程網",

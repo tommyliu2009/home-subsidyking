@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 12:03",
+ "generated": "2026-12-28 12:28",
  "counts": {
   "green": 57,
   "yellow": 10,
@@ -203,21 +203,21 @@
   {
    "name": "台股資金脈動",
    "url": "https://stock.moneyflow.tw/",
-   "section": "grok",
-   "http": 200,
+   "section": "claude",
+   "http": 0,
    "cert_expires": null,
    "https_ok": false,
    "updated": null,
    "updated_label": null,
    "light": "red",
    "notes": [
-    "憑證未核發或不相符，瀏覽器會顯示不安全警告"
+    "無法連線（憑證錯誤）"
    ]
   },
   {
    "name": "全球資產觀察",
    "url": "https://a.moneyflow.tw/",
-   "section": "grok",
+   "section": "claude",
    "http": 200,
    "cert_expires": "2027-03-06",
    "https_ok": true,
@@ -229,7 +229,7 @@
   {
    "name": "台灣不動產市場觀察",
    "url": "https://real-estate.moneyflow.tw/",
-   "section": "grok",
+   "section": "claude",
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,

@@ -18,9 +18,9 @@ UA = 'Mozilla/5.0 (compatible; RenheHomePortal/1.0; +https://home.subsidyking.tw
 HOST = 'home.subsidyking.tw'
 BASE = 'https://' + HOST + '/'
 CATS = ['補助資源', '政策與政府情報', '政府標案', '新聞媒體', '金融與不動產', '勞動與法規', '課程與場地', '協會與公益', '品牌與電商', '好物網店中店', '社群粉專', '公司與保留站', '其他']  # 2026-12-27 分類細分
-SEC_LABEL = {'grok': 'Grok Bot 維護', 'lianzhi': '聯智網站', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
-WHO_LABEL = {'grok': 'Grok Bot 維護', 'muse': 'Muse 維護', 'monitor': '只監看'}
-SECTIONS = ['grok', 'lianzhi', 'muse', 'monitor', 'other']
+SEC_LABEL = {'grok': 'Grok Bot 維護', 'lianzhi': '聯智網站', 'claude': 'Claude 維護', 'muse': 'Muse 維護', 'monitor': '只監看', 'other': '其他已建網站'}
+WHO_LABEL = {'grok': 'Grok Bot 維護', 'claude': 'Claude 維護', 'muse': 'Muse 維護', 'monitor': '只監看'}
+SECTIONS = ['grok', 'lianzhi', 'claude', 'muse', 'monitor', 'other']
 
 cfg = json.load(open(os.path.join(HERE, 'sites.json'), encoding='utf8'))
 sites = cfg['sites']
@@ -292,6 +292,7 @@ footer .ad{margin-top:4px;line-height:1.6}
 body = '\n'.join([
     section_html('grok', 'Grok Bot 維護的網站', '每天自動更新與檢查的網站，依類別排列。'),
     section_html('lianzhi', '聯智網站', '聯智有限公司與第二大腦學院相關網站。'),
+    section_html('claude', 'Claude 維護的網站', '由 Claude 建立與維護，這裡列出連結與狀態。'),
     section_html('muse', 'Muse 維護的網站', '由 Muse 維護，這裡只列連結與狀態。'),
     section_html('monitor', '只監看的網站', '只做狀態監看，不修改內容。'),
     section_html('other', '其他已建網站', ''),

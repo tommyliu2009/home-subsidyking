@@ -788,6 +788,18 @@
       "check_ad": false,
       "inspect_mode": "reachability",
       "kind": "shop"
+    },
+    {
+      "name": "高齡自主學習補助網",
+      "url": "https://web33.subsidyking.tw/",
+      "repo": "senior-learning",
+      "intro": "整理教育部補助高齡自主學習團體實施計畫的申請資格、每計畫最高8萬元補助、申請時程與步驟、各地真實案例，以及帶領人培訓與合格證明書取得方式。",
+      "category": "補助資源",
+      "section": "grok",
+      "daily": false,
+      "expect_ga": "G-7374EDFKBH",
+      "check_ad": true,
+      "maintainer": "grok"
     }
   ]
 }

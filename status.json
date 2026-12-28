@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28 10:32",
+ "generated": "2026-12-28 11:18",
  "counts": {
-  "green": 54,
-  "yellow": 11,
+  "green": 56,
+  "yellow": 10,
   "red": 1
  },
  "sites": [
@@ -111,12 +111,10 @@
    "http": 200,
    "cert_expires": "2027-03-15",
    "https_ok": true,
-   "updated": "2026-12-23 19:07",
+   "updated": "2026-12-28 10:44",
    "updated_label": "資料更新",
-   "light": "yellow",
-   "notes": [
-    "資料停在 2026-12-23（5 天未更新）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "標案競爭情報",
@@ -819,6 +817,18 @@
    "https_ok": true,
    "updated": null,
    "updated_label": null,
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "高齡自主學習補助網",
+   "url": "https://web33.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-28",
+   "https_ok": true,
+   "updated": "2026-12-28",
+   "updated_label": "最後核對日",
    "light": "green",
    "notes": []
   }

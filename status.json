@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28 11:18",
+ "generated": "2026-12-28 12:03",
  "counts": {
-  "green": 56,
+  "green": 57,
   "yellow": 10,
   "red": 1
  },
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28 10:29",
+   "updated": "2026-12-28 11:20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-28 10:18",
+   "updated": "2026-12-28 11:20",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -823,6 +823,18 @@
   {
    "name": "高齡自主學習補助網",
    "url": "https://web33.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-28",
+   "https_ok": true,
+   "updated": "2026-12-28",
+   "updated_label": "最後核對日",
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "長青樂齡補助王",
+   "url": "https://web12.subsidyking.tw/",
    "section": "grok",
    "http": 200,
    "cert_expires": "2027-03-28",

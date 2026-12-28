@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28 12:28",
+ "generated": "2026-12-29 07:00",
  "counts": {
-  "green": 57,
+  "green": 48,
   "yellow": 10,
-  "red": 1
+  "red": 10
  },
  "sites": [
   {
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28 11:20",
+   "updated": "2026-12-29 03:47",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-28 11:20",
+   "updated": "2026-12-29 03:47",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -37,7 +37,7 @@
    "http": 200,
    "cert_expires": "2027-03-17",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -49,7 +49,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -61,7 +61,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-28 05:35",
+   "updated": "2026-12-29 05:35",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -73,7 +73,7 @@
    "http": 200,
    "cert_expires": "2027-03-14",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -85,7 +85,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -101,7 +101,7 @@
    "updated_label": "最後核對日",
    "light": "yellow",
    "notes": [
-    "資料停在 2026-12-16（12 天未更新）"
+    "資料停在 2026-12-16（13 天未更新）"
    ]
   },
   {
@@ -111,7 +111,7 @@
    "http": 200,
    "cert_expires": "2027-03-15",
    "https_ok": true,
-   "updated": "2026-12-28 10:44",
+   "updated": "2026-12-29 02:29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -135,7 +135,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -147,7 +147,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -159,7 +159,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -171,7 +171,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -183,7 +183,7 @@
    "http": 200,
    "cert_expires": "2027-03-28",
    "https_ok": true,
-   "updated": "2026-12-28 05:40",
+   "updated": "2026-12-29 05:34",
    "updated_label": "最後更新",
    "light": "green",
    "notes": []
@@ -195,7 +195,7 @@
    "http": 200,
    "cert_expires": "2027-03-05",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "產生日",
    "light": "green",
    "notes": []
@@ -204,14 +204,14 @@
    "name": "台股資金脈動",
    "url": "https://stock.moneyflow.tw/",
    "section": "claude",
-   "http": 0,
+   "http": 200,
    "cert_expires": null,
    "https_ok": false,
    "updated": null,
    "updated_label": null,
    "light": "red",
    "notes": [
-    "無法連線（憑證錯誤）"
+    "憑證未核發或不相符，瀏覽器會顯示不安全警告"
    ]
   },
   {
@@ -257,7 +257,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -293,7 +293,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -381,7 +381,7 @@
    "http": 200,
    "cert_expires": "2027-03-28",
    "https_ok": true,
-   "updated": "2026-12-28 04:01",
+   "updated": "2026-12-29 03:47",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -498,25 +498,29 @@
    "name": "貓裏紅茶",
    "url": "https://www.mltea.com.tw/",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-05-06",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "新住民好物網",
    "url": "https://www.newgoods.com.tw/",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "新女力傳媒",
@@ -558,20 +562,22 @@
    "name": "雲端共創・嘉惠頭家",
    "url": "https://1yun.com.tw/",
    "section": "monitor",
-   "http": 200,
-   "cert_expires": "2027-01-18",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "FB 粉專｜新住民好物網",
    "url": "https://www.facebook.com/profile.php?id=979571148572620",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -585,7 +591,7 @@
    "url": "https://www.facebook.com/profile.php?id=630933743429154",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -599,7 +605,7 @@
    "url": "https://www.facebook.com/profile.php?id=513581538499574",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -613,7 +619,7 @@
    "url": "https://www.facebook.com/profile.php?id=618426938011707",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -627,7 +633,7 @@
    "url": "https://www.facebook.com/profile.php?id=1449126871623153",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -641,7 +647,7 @@
    "url": "https://www.facebook.com/profile.php?id=61597555120386",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -655,7 +661,7 @@
    "url": "https://www.facebook.com/buzhubaihua",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-05",
+   "cert_expires": "2027-01-06",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
@@ -668,61 +674,71 @@
    "name": "好物網店中店｜台灣新住民產業協會",
    "url": "https://www.newgoods.com.tw/@IMMIGRANTS",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "好物網店中店｜浪漫草原",
    "url": "https://www.newgoods.com.tw/@LANGMAN",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "好物網店中店｜馬來西亞燕窩",
    "url": "https://www.newgoods.com.tw/@BIRDNEST",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "好物網店中店｜豫章油甘休閒農場",
    "url": "https://www.newgoods.com.tw/@YUJHANGYOUGAN",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "好物網店中店｜果滋軒",
    "url": "https://www.newgoods.com.tw/@JUJUJUICE",
    "section": "muse",
-   "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "http": 0,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "無法連線（憑證錯誤）"
+   ]
   },
   {
    "name": "好物網店中店｜馬來西亞貓山王榴槤",
@@ -741,12 +757,15 @@
    "url": "https://www.newgoods.com.tw/@HUIXINYUAN",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-19",
-   "https_ok": true,
+   "cert_expires": null,
+   "https_ok": false,
    "updated": null,
    "updated_label": null,
-   "light": "green",
-   "notes": []
+   "light": "red",
+   "notes": [
+    "HTTPS 憑證錯誤，瀏覽器會顯示不安全警告",
+    "回應慢（8.0 秒）"
+   ]
   },
   {
    "name": "好物網店中店｜憶之味",

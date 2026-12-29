@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30 00:24",
+ "generated": "2026-12-30 07:06",
  "counts": {
   "green": 58,
   "yellow": 10,
@@ -13,7 +13,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-29 03:47",
+   "updated": "2026-12-30 03:52",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -25,7 +25,7 @@
    "http": 200,
    "cert_expires": "2027-03-26",
    "https_ok": true,
-   "updated": "2026-12-29 03:47",
+   "updated": "2026-12-30 03:52",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -37,7 +37,7 @@
    "http": 200,
    "cert_expires": "2027-03-17",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -49,7 +49,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -61,7 +61,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-29 05:35",
+   "updated": "2026-12-30 05:35",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -73,7 +73,7 @@
    "http": 200,
    "cert_expires": "2027-03-14",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -85,7 +85,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -111,7 +111,7 @@
    "http": 200,
    "cert_expires": "2027-03-15",
    "https_ok": true,
-   "updated": "2026-12-29 18:36",
+   "updated": "2026-12-30 03:02",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -135,7 +135,7 @@
    "http": 200,
    "cert_expires": "2027-03-11",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -147,7 +147,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -159,7 +159,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -171,7 +171,7 @@
    "http": 200,
    "cert_expires": "2027-03-10",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -183,7 +183,7 @@
    "http": 200,
    "cert_expires": "2027-03-28",
    "https_ok": true,
-   "updated": "2026-12-29 05:34",
+   "updated": "2026-12-30 05:54",
    "updated_label": "最後更新",
    "light": "green",
    "notes": []
@@ -195,7 +195,7 @@
    "http": 200,
    "cert_expires": "2027-03-05",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "產生日",
    "light": "green",
    "notes": []
@@ -257,7 +257,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -293,7 +293,7 @@
    "http": 200,
    "cert_expires": "2027-03-16",
    "https_ok": true,
-   "updated": "2026-12-29",
+   "updated": "2026-12-30",
    "updated_label": "最後核對日",
    "light": "green",
    "notes": []
@@ -381,7 +381,7 @@
    "http": 200,
    "cert_expires": "2027-03-28",
    "https_ok": true,
-   "updated": "2026-12-29 03:47",
+   "updated": "2026-12-30 03:52",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -571,13 +571,13 @@
    "url": "https://www.facebook.com/profile.php?id=979571148572620",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -585,13 +585,13 @@
    "url": "https://www.facebook.com/profile.php?id=630933743429154",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -599,13 +599,13 @@
    "url": "https://www.facebook.com/profile.php?id=513581538499574",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -613,13 +613,13 @@
    "url": "https://www.facebook.com/profile.php?id=618426938011707",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -627,13 +627,13 @@
    "url": "https://www.facebook.com/profile.php?id=1449126871623153",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -641,13 +641,13 @@
    "url": "https://www.facebook.com/profile.php?id=61597555120386",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {
@@ -655,13 +655,13 @@
    "url": "https://www.facebook.com/buzhubaihua",
    "section": "muse",
    "http": 200,
-   "cert_expires": "2027-01-06",
+   "cert_expires": "2027-01-07",
    "https_ok": true,
    "updated": null,
    "updated_label": null,
    "light": "yellow",
    "notes": [
-    "憑證 7 天後到期"
+    "憑證 8 天後到期"
    ]
   },
   {

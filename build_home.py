@@ -374,7 +374,7 @@ page = f'''<!doctype html>
 </script>
 <footer><div class="wrap">
 <div>維護：仁禾資訊管理</div>
-<div class="ad">仁禾資訊管理<br>tommyliu2009@gmail.com<br>Line 帳號: tommyliu2009</div>
+<div class="ad">仁禾資訊管理<br><a href="mailto:tommyliu2009@gmail.com">tommyliu2009@gmail.com</a><br>Line 帳號: tommyliu2009</div>
 </div></footer>
 </body>
 </html>

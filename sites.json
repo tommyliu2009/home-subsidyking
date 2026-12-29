@@ -811,6 +811,18 @@
       "expect_ga": "G-7374EDFKBH",
       "check_ad": true,
       "maintainer": "grok"
+    },
+    {
+      "name": "中小微補助王",
+      "url": "https://sme.subsidyking.tw/",
+      "repo": "sme-subsidy",
+      "intro": "整理中小微企業八年千億方案（支持及壯大中小微企業方案）的政策規劃、修法進度與現有服務，並依數位轉型、淨零轉型、通路發展、群聚共榮、新創拔尖五大策略，整理 SBIR、SIIR、CITD、單店導入、小型企業人力提升、低碳輔導、海外通路、專案貸款等中小微企業補助與貸款。",
+      "category": "補助資源",
+      "section": "grok",
+      "daily": false,
+      "expect_ga": "G-7374EDFKBH",
+      "check_ad": true,
+      "maintainer": "grok"
     }
   ]
 }

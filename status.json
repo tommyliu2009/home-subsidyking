@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-29 16:57",
+ "generated": "2026-12-29 23:40",
  "counts": {
-  "green": 57,
+  "green": 58,
   "yellow": 10,
   "red": 1
  },
@@ -111,7 +111,7 @@
    "http": 200,
    "cert_expires": "2027-03-15",
    "https_ok": true,
-   "updated": "2026-12-29 02:29",
+   "updated": "2026-12-29 18:36",
    "updated_label": "資料更新",
    "light": "green",
    "notes": []
@@ -841,6 +841,18 @@
    "https_ok": true,
    "updated": "2026-12-28",
    "updated_label": "最後核對日",
+   "light": "green",
+   "notes": []
+  },
+  {
+   "name": "中小微補助王",
+   "url": "https://sme.subsidyking.tw/",
+   "section": "grok",
+   "http": 200,
+   "cert_expires": "2027-03-29",
+   "https_ok": true,
+   "updated": "2026-12-29",
+   "updated_label": "核對日",
    "light": "green",
    "notes": []
   }

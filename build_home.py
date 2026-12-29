@@ -226,7 +226,7 @@ def card(s):
         notes = '\n<p class="note n-' + L + '">⚠ ' + esc('；'.join(r['notes'])) + '</p>'
     return f'''<article class="card l-{L}" data-light="{L}" data-cat="{esc(s['category'])}" data-href="{esc(s['url'])}">
 <div class="ch"><span class="dot" title="{LIGHT_TXT[L]}" aria-label="狀態：{LIGHT_TXT[L]}"></span><h3><a href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(s['name'])}</a></h3><a class="dom" href="{esc(s['url'])}" target="_blank" rel="noopener">{esc(show_host)}</a></div>
-<p class="intro">{esc(s['intro'])}</p>{notes}
+{notes}
 </article>'''
 
 def section_html(sec, title, desc):

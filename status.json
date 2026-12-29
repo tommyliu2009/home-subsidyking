@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-29 07:00",
+ "generated": "2026-12-29 16:57",
  "counts": {
-  "green": 48,
+  "green": 57,
   "yellow": 10,
-  "red": 10
+  "red": 1
  },
  "sites": [
   {
@@ -281,7 +281,7 @@
    "http": 200,
    "cert_expires": "2027-03-24",
    "https_ok": true,
-   "updated": "2026-12-28 07:59",
+   "updated": "2026-12-29 07:58",
    "updated_label": "更新時間",
    "light": "green",
    "notes": []
@@ -369,7 +369,7 @@
    "http": 200,
    "cert_expires": "2027-03-22",
    "https_ok": true,
-   "updated": "2026-12-22 14:42",
+   "updated": "2026-12-29 16:53",
    "updated_label": "最後更新",
    "light": "green",
    "notes": []
@@ -498,29 +498,25 @@
    "name": "貓裏紅茶",
    "url": "https://www.mltea.com.tw/",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-05-06",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "新住民好物網",
    "url": "https://www.newgoods.com.tw/",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "新女力傳媒",
@@ -562,15 +558,13 @@
    "name": "雲端共創・嘉惠頭家",
    "url": "https://1yun.com.tw/",
    "section": "monitor",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-07-03",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "FB 粉專｜新住民好物網",
@@ -674,71 +668,61 @@
    "name": "好物網店中店｜台灣新住民產業協會",
    "url": "https://www.newgoods.com.tw/@IMMIGRANTS",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜浪漫草原",
    "url": "https://www.newgoods.com.tw/@LANGMAN",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜馬來西亞燕窩",
    "url": "https://www.newgoods.com.tw/@BIRDNEST",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜豫章油甘休閒農場",
    "url": "https://www.newgoods.com.tw/@YUJHANGYOUGAN",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜果滋軒",
    "url": "https://www.newgoods.com.tw/@JUJUJUICE",
    "section": "muse",
-   "http": 0,
-   "cert_expires": null,
-   "https_ok": false,
+   "http": 200,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "無法連線（憑證錯誤）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜馬來西亞貓山王榴槤",
@@ -757,15 +741,12 @@
    "url": "https://www.newgoods.com.tw/@HUIXINYUAN",
    "section": "muse",
    "http": 200,
-   "cert_expires": null,
-   "https_ok": false,
+   "cert_expires": "2027-01-19",
+   "https_ok": true,
    "updated": null,
    "updated_label": null,
-   "light": "red",
-   "notes": [
-    "HTTPS 憑證錯誤，瀏覽器會顯示不安全警告",
-    "回應慢（8.0 秒）"
-   ]
+   "light": "green",
+   "notes": []
   },
   {
    "name": "好物網店中店｜憶之味",

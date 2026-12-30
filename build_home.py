@@ -167,6 +167,38 @@ def check(s):
     elif cert_note:
         yellow.append(cert_note)
     day, dstr, lab = page_date(body) if body else (None, None, None)
+    # web26 的頁面另有手動來源的舊核對日；總覽改讀使用者要求顯示的「最新更新」。
+    if body and host == 'web26.subsidyking.tw':
+        m = re.search(r'<div class="updbar"><b>最新更新：\s*' + DATE_RE + r'(?:\s+(\d\d:\d\d))?', body)
+        if m:
+            try:
+                latest = dt.date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+                day = latest
+                dstr = latest.isoformat() + (' ' + m.group(4) if m.group(4) else '')
+                lab = '最新更新'
+            except ValueError:
+                pass
+        # 最新更新日期也會在部分來源失敗時前進，因此另查本機紀錄，避免掩蓋失敗。
+        try:
+            base = '/workspace/esf/state/'
+            def load(name):
+                with open(base + name, encoding='utf8') as f:
+                    return json.load(f)
+            mon = load('monthly_ui.json')
+            news = load('news.json')
+            sources = load('sources_state.json')
+            failed = (
+                bool(mon.get('fails'))
+                or any(v.get('fails') for v in (news.get('feeds') or {}).values())
+                or any(v.get('fails') for v in sources.values())
+            )
+            pending = any(v.get('pending') for v in sources.values())
+            if failed:
+                yellow.append('部分官方資料抓取失敗')
+            if pending:
+                yellow.append('官方來源有變動待複核')
+        except (OSError, ValueError, AttributeError, TypeError):
+            pass
     res['updated'] = dstr; res['updated_label'] = lab
     if day and day <= TODAY and s.get('daily'):
         age = (TODAY - day).days

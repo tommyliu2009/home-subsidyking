@@ -7,7 +7,6 @@
     "web6.subsidyking.tw",
     "web8.subsidyking.tw",
     "web11.subsidyking.tw",
-    "web13.subsidyking.tw",
     "web14.subsidyking.tw",
     "web15.subsidyking.tw",
     "web16.subsidyking.tw",
@@ -820,6 +819,18 @@
       "category": "補助資源",
       "section": "grok",
       "daily": false,
+      "expect_ga": "G-7374EDFKBH",
+      "check_ad": true,
+      "maintainer": "grok"
+    },
+    {
+      "name": "商圈補助網",
+      "url": "https://web13.subsidyking.tw/",
+      "repo": "shangquan-subsidy",
+      "intro": "彙整全台 22 縣市官方盤點商圈、中央與地方商圈補助、歷年核定名單與每日商圈新聞活動。",
+      "category": "補助資源",
+      "section": "grok",
+      "daily": true,
       "expect_ga": "G-7374EDFKBH",
       "check_ad": true,
       "maintainer": "grok"
